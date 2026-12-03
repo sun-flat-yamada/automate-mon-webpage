@@ -1,13 +1,13 @@
 {
-  "generatedAtJst": "2026-11-25T13:00:46.768+09:00",
+  "generatedAtJst": "2026-12-03T13:09:31.417+09:00",
   "repository": "sun-flat-yamada/automate-mon-webpage",
   "overall": {
-    "totalSnapshots": 58,
+    "totalSnapshots": 59,
     "currentStockCount": 1,
     "firstSnapshotDate": "2026-09-12T08:04:28.000+09:00",
-    "lastSnapshotDate": "2026-11-25T13:00:42.000+09:00",
+    "lastSnapshotDate": "2026-12-03T13:09:26.000+09:00",
     "stockIn": {
-      "totalAdded": 68,
+      "totalAdded": 69,
       "byDayOfWeek": [
         {
           "day": 0,
@@ -28,28 +28,28 @@
           "dayName": "Tue",
           "dayNameJa": "火",
           "count": 24,
-          "percentage": 35.3
+          "percentage": 34.8
         },
         {
           "day": 3,
           "dayName": "Wed",
           "dayNameJa": "水",
           "count": 25,
-          "percentage": 36.8
+          "percentage": 36.2
         },
         {
           "day": 4,
           "dayName": "Thu",
           "dayNameJa": "木",
-          "count": 16,
-          "percentage": 23.5
+          "count": 17,
+          "percentage": 24.6
         },
         {
           "day": 5,
           "dayName": "Fri",
           "dayNameJa": "金",
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "day": 6,
@@ -63,7 +63,7 @@
         "dayName": "Wed",
         "dayNameJa": "水",
         "count": 25,
-        "percentage": 36.8
+        "percentage": 36.2
       },
       "byHour": [
         {
@@ -74,12 +74,12 @@
         {
           "hour": 1,
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "hour": 2,
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "hour": 3,
@@ -94,7 +94,7 @@
         {
           "hour": 5,
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "hour": 6,
@@ -119,7 +119,7 @@
         {
           "hour": 10,
           "count": 21,
-          "percentage": 30.9
+          "percentage": 30.4
         },
         {
           "hour": 11,
@@ -133,13 +133,13 @@
         },
         {
           "hour": 13,
-          "count": 30,
-          "percentage": 44.1
+          "count": 31,
+          "percentage": 44.9
         },
         {
           "hour": 14,
           "count": 4,
-          "percentage": 5.9
+          "percentage": 5.8
         },
         {
           "hour": 15,
@@ -159,12 +159,12 @@
         {
           "hour": 18,
           "count": 3,
-          "percentage": 4.4
+          "percentage": 4.3
         },
         {
           "hour": 19,
           "count": 7,
-          "percentage": 10.3
+          "percentage": 10.1
         },
         {
           "hour": 20,
@@ -189,12 +189,29 @@
       ],
       "peakHour": {
         "hour": 13,
-        "count": 30,
-        "percentage": 44.1
+        "count": 31,
+        "percentage": 44.9
       },
-      "averageIntervalHours": 224.5,
-      "medianIntervalHours": 167.1,
+      "averageIntervalHours": 222.7,
+      "medianIntervalHours": 179.6,
       "recentEvents": [
+        {
+          "id": "evt-in-94",
+          "type": "in",
+          "timestamp": "2026-12-03T04:09:26.000Z",
+          "timestampJstStr": "2026-12-03T13:09:26.000+09:00",
+          "target": "dell_outlets_workstations",
+          "product": {
+            "price": "\\264,000",
+            "specifications": "Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array",
+            "os_office": "Windows 11 Pro",
+            "memory": "32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+            "video_controller": "Intel Integrated Graphics",
+            "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\264,000 | Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array | 32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | Intel Integrated Graphics | Windows 11 Pro"
+        },
         {
           "id": "evt-in-92",
           "type": "in",
@@ -517,31 +534,14 @@
             "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
           },
           "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-62",
-          "type": "in",
-          "timestamp": "2026-10-27T04:52:04.000Z",
-          "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
         }
       ]
     },
     "stockOut": {
-      "totalRemoved": 68,
+      "totalRemoved": 69,
       "minDurationMinutes": 324,
       "medianDurationMinutes": 8819,
-      "averageDurationMinutes": 10534,
+      "averageDurationMinutes": 10548,
       "maxDurationMinutes": 41709,
       "durationBuckets": [
         {
@@ -556,28 +556,28 @@
           "minMinutes": 60,
           "maxMinutes": 360,
           "count": 8,
-          "percentage": 11.9
+          "percentage": 11.8
         },
         {
           "label": "6 〜 24 時間",
           "minMinutes": 360,
           "maxMinutes": 1440,
           "count": 3,
-          "percentage": 4.5
+          "percentage": 4.4
         },
         {
           "label": "1 〜 3 日",
           "minMinutes": 1440,
           "maxMinutes": 4320,
           "count": 9,
-          "percentage": 13.4
+          "percentage": 13.2
         },
         {
           "label": "3 日以上",
           "minMinutes": 4320,
           "maxMinutes": null,
-          "count": 47,
-          "percentage": 70.1
+          "count": 48,
+          "percentage": 70.6
         }
       ],
       "byDayOfWeek": [
@@ -593,54 +593,54 @@
           "dayName": "Mon",
           "dayNameJa": "月",
           "count": 9,
-          "percentage": 13.2
+          "percentage": 13
         },
         {
           "day": 2,
           "dayName": "Tue",
           "dayNameJa": "火",
           "count": 26,
-          "percentage": 38.2
+          "percentage": 37.7
         },
         {
           "day": 3,
           "dayName": "Wed",
           "dayNameJa": "水",
           "count": 11,
-          "percentage": 16.2
+          "percentage": 15.9
         },
         {
           "day": 4,
           "dayName": "Thu",
           "dayNameJa": "木",
-          "count": 5,
-          "percentage": 7.4
+          "count": 6,
+          "percentage": 8.7
         },
         {
           "day": 5,
           "dayName": "Fri",
           "dayNameJa": "金",
           "count": 11,
-          "percentage": 16.2
+          "percentage": 15.9
         },
         {
           "day": 6,
           "dayName": "Sat",
           "dayNameJa": "土",
           "count": 4,
-          "percentage": 5.9
+          "percentage": 5.8
         }
       ],
       "byHour": [
         {
           "hour": 0,
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "hour": 1,
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "hour": 2,
@@ -665,7 +665,7 @@
         {
           "hour": 6,
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "hour": 7,
@@ -675,37 +675,37 @@
         {
           "hour": 8,
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "hour": 9,
           "count": 5,
-          "percentage": 7.4
+          "percentage": 7.2
         },
         {
           "hour": 10,
           "count": 3,
-          "percentage": 4.4
+          "percentage": 4.3
         },
         {
           "hour": 11,
           "count": 3,
-          "percentage": 4.4
+          "percentage": 4.3
         },
         {
           "hour": 12,
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "hour": 13,
-          "count": 23,
-          "percentage": 33.8
+          "count": 24,
+          "percentage": 34.8
         },
         {
           "hour": 14,
           "count": 3,
-          "percentage": 4.4
+          "percentage": 4.3
         },
         {
           "hour": 15,
@@ -715,7 +715,7 @@
         {
           "hour": 16,
           "count": 10,
-          "percentage": 14.7
+          "percentage": 14.5
         },
         {
           "hour": 17,
@@ -725,12 +725,12 @@
         {
           "hour": 18,
           "count": 4,
-          "percentage": 5.9
+          "percentage": 5.8
         },
         {
           "hour": 19,
           "count": 1,
-          "percentage": 1.5
+          "percentage": 1.4
         },
         {
           "hour": 20,
@@ -750,10 +750,30 @@
         {
           "hour": 23,
           "count": 3,
-          "percentage": 4.4
+          "percentage": 4.3
         }
       ],
       "recentEvents": [
+        {
+          "id": "evt-out-93",
+          "type": "out",
+          "timestamp": "2026-12-03T04:09:26.000Z",
+          "timestampJstStr": "2026-12-03T13:09:26.000+09:00",
+          "target": "dell_outlets_workstations",
+          "product": {
+            "price": "\\286,000",
+            "specifications": "Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array",
+            "os_office": "Windows 11 Pro",
+            "memory": "32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+            "video_controller": "Intel Integrated Graphics",
+            "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\286,000 | Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array | 32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | Intel Integrated Graphics | Windows 11 Pro",
+          "stockInTimestamp": "2026-11-25T04:00:42.000Z",
+          "durationMinutes": 11529,
+          "durationHours": 192.2
+        },
         {
           "id": "evt-out-89",
           "type": "out",
@@ -1133,34 +1153,14 @@
           "stockInTimestamp": "2026-10-27T04:52:04.000Z",
           "durationMinutes": 8384,
           "durationHours": 139.7
-        },
-        {
-          "id": "evt-out-16",
-          "type": "out",
-          "timestamp": "2026-10-30T15:12:27.000Z",
-          "timestampJstStr": "2026-10-31T00:12:27.000+09:00",
-          "target": "dell_outlets_desktops",
-          "product": {
-            "price": "\\99,000",
-            "specifications": "Dell Slim Desktop DS1265,AMD Ryzen 7 170 (8 Core, Up to 4.75GHz, 20MB Cache, 45W)",
-            "os_office": "Windows 11 Home",
-            "memory": "8GB (1X8GB) Up to 4800MT/s DDR5 SoDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive",
-            "video_controller": "AMD Radeon 680M Graphics",
-            "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,MediaTek Wi-Fi 6 MT7920, 2x2, 802.11ax, Bluetooth Wireless card"
-          },
-          "productSignature": "\\99,000 | Dell Slim Desktop DS1265,AMD Ryzen 7 170 (8 Core, Up to 4.75GHz, 20MB Cache, 45W) | 8GB (1X8GB) Up to 4800MT/s DDR5 SoDIMM Non-ECC | 512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive | AMD Radeon 680M Graphics | Windows 11 Home",
-          "stockInTimestamp": "2026-10-21T01:52:40.000Z",
-          "durationMinutes": 13760,
-          "durationHours": 229.3
         }
       ]
     },
     "prediction": {
       "nextStockIn": {
         "recommendedDays": [
-          "水曜日 (36.8%)",
-          "火曜日 (35.3%)"
+          "水曜日 (36.2%)",
+          "火曜日 (34.8%)"
         ],
         "recommendedHours": [
           13,
@@ -1168,7 +1168,7 @@
           19
         ],
         "confidence": "High",
-        "summary": "過去の傾向から、特に【水曜日 (36.8%)・火曜日 (35.3%)】の【13:00〜14:00、10:00〜11:00、19:00〜20:00 (JST)】に入荷が集中する傾向があります。"
+        "summary": "過去の傾向から、特に【水曜日 (36.2%)・火曜日 (34.8%)】の【13:00〜14:00、10:00〜11:00、19:00〜20:00 (JST)】に入荷が集中する傾向があります。"
       },
       "purchaseUrgency": {
         "fastSelloutMinutes": 324,
@@ -1183,7 +1183,7 @@
       "targetName": "dell_outlets_workstations",
       "currentStock": [
         {
-          "price": "\\286,000",
+          "price": "\\264,000",
           "specifications": "Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array",
           "os_office": "Windows 11 Pro",
           "memory": "32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC",
@@ -1192,11 +1192,11 @@
           "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
         }
       ],
-      "totalSnapshots": 28,
+      "totalSnapshots": 29,
       "firstSnapshotDate": "2026-09-12T08:04:28.000+09:00",
-      "lastSnapshotDate": "2026-11-25T13:00:42.000+09:00",
+      "lastSnapshotDate": "2026-12-03T13:09:26.000+09:00",
       "stockIn": {
-        "totalAdded": 46,
+        "totalAdded": 47,
         "byDayOfWeek": [
           {
             "day": 0,
@@ -1217,21 +1217,21 @@
             "dayName": "Tue",
             "dayNameJa": "火",
             "count": 20,
-            "percentage": 43.5
+            "percentage": 42.6
           },
           {
             "day": 3,
             "dayName": "Wed",
             "dayNameJa": "水",
             "count": 17,
-            "percentage": 37
+            "percentage": 36.2
           },
           {
             "day": 4,
             "dayName": "Thu",
             "dayNameJa": "木",
-            "count": 9,
-            "percentage": 19.6
+            "count": 10,
+            "percentage": 21.3
           },
           {
             "day": 5,
@@ -1252,7 +1252,7 @@
           "dayName": "Tue",
           "dayNameJa": "火",
           "count": 20,
-          "percentage": 43.5
+          "percentage": 42.6
         },
         "byHour": [
           {
@@ -1283,7 +1283,7 @@
           {
             "hour": 5,
             "count": 1,
-            "percentage": 2.2
+            "percentage": 2.1
           },
           {
             "hour": 6,
@@ -1308,7 +1308,7 @@
           {
             "hour": 10,
             "count": 15,
-            "percentage": 32.6
+            "percentage": 31.9
           },
           {
             "hour": 11,
@@ -1322,8 +1322,8 @@
           },
           {
             "hour": 13,
-            "count": 26,
-            "percentage": 56.5
+            "count": 27,
+            "percentage": 57.4
           },
           {
             "hour": 14,
@@ -1378,12 +1378,29 @@
         ],
         "peakHour": {
           "hour": 13,
-          "count": 26,
-          "percentage": 56.5
+          "count": 27,
+          "percentage": 57.4
         },
-        "averageIntervalHours": 236.6,
-        "medianIntervalHours": 221.7,
+        "averageIntervalHours": 231,
+        "medianIntervalHours": 206.9,
         "recentEvents": [
+          {
+            "id": "evt-in-94",
+            "type": "in",
+            "timestamp": "2026-12-03T04:09:26.000Z",
+            "timestampJstStr": "2026-12-03T13:09:26.000+09:00",
+            "target": "dell_outlets_workstations",
+            "product": {
+              "price": "\\264,000",
+              "specifications": "Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array",
+              "os_office": "Windows 11 Pro",
+              "memory": "32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+              "video_controller": "Intel Integrated Graphics",
+              "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\264,000 | Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array | 32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | Intel Integrated Graphics | Windows 11 Pro"
+          },
           {
             "id": "evt-in-92",
             "type": "in",
@@ -1706,31 +1723,14 @@
               "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
             },
             "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
-          },
-          {
-            "id": "evt-in-26",
-            "type": "in",
-            "timestamp": "2026-10-21T01:52:35.000Z",
-            "timestampJstStr": "2026-10-21T10:52:35.000+09:00",
-            "target": "dell_outlets_workstations",
-            "product": {
-              "price": "\\203,500",
-              "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-              "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-              "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-            },
-            "productSignature": "\\203,500 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
           }
         ]
       },
       "stockOut": {
-        "totalRemoved": 46,
+        "totalRemoved": 47,
         "minDurationMinutes": 324,
         "medianDurationMinutes": 8819,
-        "averageDurationMinutes": 13297,
+        "averageDurationMinutes": 13259,
         "maxDurationMinutes": 41709,
         "durationBuckets": [
           {
@@ -1745,7 +1745,7 @@
             "minMinutes": 60,
             "maxMinutes": 360,
             "count": 2,
-            "percentage": 4.4
+            "percentage": 4.3
           },
           {
             "label": "6 〜 24 時間",
@@ -1759,14 +1759,14 @@
             "minMinutes": 1440,
             "maxMinutes": 4320,
             "count": 5,
-            "percentage": 11.1
+            "percentage": 10.9
           },
           {
             "label": "3 日以上",
             "minMinutes": 4320,
             "maxMinutes": null,
-            "count": 37,
-            "percentage": 82.2
+            "count": 38,
+            "percentage": 82.6
           }
         ],
         "byDayOfWeek": [
@@ -1782,35 +1782,35 @@
             "dayName": "Mon",
             "dayNameJa": "月",
             "count": 7,
-            "percentage": 15.2
+            "percentage": 14.9
           },
           {
             "day": 2,
             "dayName": "Tue",
             "dayNameJa": "火",
             "count": 20,
-            "percentage": 43.5
+            "percentage": 42.6
           },
           {
             "day": 3,
             "dayName": "Wed",
             "dayNameJa": "水",
             "count": 7,
-            "percentage": 15.2
+            "percentage": 14.9
           },
           {
             "day": 4,
             "dayName": "Thu",
             "dayNameJa": "木",
-            "count": 4,
-            "percentage": 8.7
+            "count": 5,
+            "percentage": 10.6
           },
           {
             "day": 5,
             "dayName": "Fri",
             "dayNameJa": "金",
             "count": 6,
-            "percentage": 13
+            "percentage": 12.8
           },
           {
             "day": 6,
@@ -1829,7 +1829,7 @@
           {
             "hour": 1,
             "count": 1,
-            "percentage": 2.2
+            "percentage": 2.1
           },
           {
             "hour": 2,
@@ -1854,7 +1854,7 @@
           {
             "hour": 6,
             "count": 1,
-            "percentage": 2.2
+            "percentage": 2.1
           },
           {
             "hour": 7,
@@ -1869,7 +1869,7 @@
           {
             "hour": 9,
             "count": 1,
-            "percentage": 2.2
+            "percentage": 2.1
           },
           {
             "hour": 10,
@@ -1879,22 +1879,22 @@
           {
             "hour": 11,
             "count": 3,
-            "percentage": 6.5
+            "percentage": 6.4
           },
           {
             "hour": 12,
             "count": 1,
-            "percentage": 2.2
+            "percentage": 2.1
           },
           {
             "hour": 13,
-            "count": 21,
-            "percentage": 45.7
+            "count": 22,
+            "percentage": 46.8
           },
           {
             "hour": 14,
             "count": 3,
-            "percentage": 6.5
+            "percentage": 6.4
           },
           {
             "hour": 15,
@@ -1904,7 +1904,7 @@
           {
             "hour": 16,
             "count": 3,
-            "percentage": 6.5
+            "percentage": 6.4
           },
           {
             "hour": 17,
@@ -1914,7 +1914,7 @@
           {
             "hour": 18,
             "count": 3,
-            "percentage": 6.5
+            "percentage": 6.4
           },
           {
             "hour": 19,
@@ -1924,7 +1924,7 @@
           {
             "hour": 20,
             "count": 1,
-            "percentage": 2.2
+            "percentage": 2.1
           },
           {
             "hour": 21,
@@ -1943,6 +1943,26 @@
           }
         ],
         "recentEvents": [
+          {
+            "id": "evt-out-93",
+            "type": "out",
+            "timestamp": "2026-12-03T04:09:26.000Z",
+            "timestampJstStr": "2026-12-03T13:09:26.000+09:00",
+            "target": "dell_outlets_workstations",
+            "product": {
+              "price": "\\286,000",
+              "specifications": "Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array",
+              "os_office": "Windows 11 Pro",
+              "memory": "32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+              "video_controller": "Intel Integrated Graphics",
+              "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\286,000 | Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array | 32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | Intel Integrated Graphics | Windows 11 Pro",
+            "stockInTimestamp": "2026-11-25T04:00:42.000Z",
+            "durationMinutes": 11529,
+            "durationHours": 192.2
+          },
           {
             "id": "evt-out-89",
             "type": "out",
@@ -2322,34 +2342,14 @@
             "stockInTimestamp": "2026-10-21T01:52:35.000Z",
             "durationMinutes": 8819,
             "durationHours": 147
-          },
-          {
-            "id": "evt-out-44",
-            "type": "out",
-            "timestamp": "2026-10-27T04:52:04.000Z",
-            "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-            "target": "dell_outlets_workstations",
-            "product": {
-              "price": "\\203,500",
-              "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-              "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-              "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-            },
-            "productSignature": "\\203,500 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro",
-            "stockInTimestamp": "2026-10-21T01:52:35.000Z",
-            "durationMinutes": 8819,
-            "durationHours": 147
           }
         ]
       },
       "prediction": {
         "nextStockIn": {
           "recommendedDays": [
-            "火曜日 (43.5%)",
-            "水曜日 (37%)"
+            "火曜日 (42.6%)",
+            "水曜日 (36.2%)"
           ],
           "recommendedHours": [
             13,
@@ -2357,7 +2357,7 @@
             18
           ],
           "confidence": "High",
-          "summary": "過去の傾向から、特に【火曜日 (43.5%)・水曜日 (37%)】の【13:00〜14:00、10:00〜11:00、18:00〜19:00 (JST)】に入荷が集中する傾向があります。"
+          "summary": "過去の傾向から、特に【火曜日 (42.6%)・水曜日 (36.2%)】の【13:00〜14:00、10:00〜11:00、18:00〜19:00 (JST)】に入荷が集中する傾向があります。"
         },
         "purchaseUrgency": {
           "fastSelloutMinutes": 324,
