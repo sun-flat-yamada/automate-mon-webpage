@@ -1,0 +1,6 @@
+Detected at: 2026-12-09T07:50:39Z
+Detected at (JST): 2026-12-09T16:50:39+09:00
+Repository: sun-flat-yamada/automate-mon-webpage
+URL: https://jpstore.dell.com/dfo/config.asp?prod=optiplex&nav=all
+Selector: 
+Hash: 7fd176b8139c51cd94acb81253f4c4ebeff81360b93885658710a60b41bd871d
