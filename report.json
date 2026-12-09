@@ -1,13 +1,13 @@
 {
-  "generatedAtJst": "2026-12-03T13:09:31.417+09:00",
+  "generatedAtJst": "2026-12-09T16:50:43.207+09:00",
   "repository": "sun-flat-yamada/automate-mon-webpage",
   "overall": {
-    "totalSnapshots": 59,
-    "currentStockCount": 1,
+    "totalSnapshots": 61,
+    "currentStockCount": 9,
     "firstSnapshotDate": "2026-09-12T08:04:28.000+09:00",
-    "lastSnapshotDate": "2026-12-03T13:09:26.000+09:00",
+    "lastSnapshotDate": "2026-12-09T16:50:39.000+09:00",
     "stockIn": {
-      "totalAdded": 69,
+      "totalAdded": 78,
       "byDayOfWeek": [
         {
           "day": 0,
@@ -28,42 +28,42 @@
           "dayName": "Tue",
           "dayNameJa": "火",
           "count": 24,
-          "percentage": 34.8
+          "percentage": 30.8
         },
         {
           "day": 3,
           "dayName": "Wed",
           "dayNameJa": "水",
-          "count": 25,
-          "percentage": 36.2
+          "count": 34,
+          "percentage": 43.6
         },
         {
           "day": 4,
           "dayName": "Thu",
           "dayNameJa": "木",
           "count": 17,
-          "percentage": 24.6
+          "percentage": 21.8
         },
         {
           "day": 5,
           "dayName": "Fri",
           "dayNameJa": "金",
           "count": 1,
-          "percentage": 1.4
+          "percentage": 1.3
         },
         {
           "day": 6,
           "dayName": "Sat",
           "dayNameJa": "土",
           "count": 2,
-          "percentage": 2.9
+          "percentage": 2.6
         }
       ],
       "peakDay": {
         "dayName": "Wed",
         "dayNameJa": "水",
-        "count": 25,
-        "percentage": 36.2
+        "count": 34,
+        "percentage": 43.6
       },
       "byHour": [
         {
@@ -74,12 +74,12 @@
         {
           "hour": 1,
           "count": 1,
-          "percentage": 1.4
+          "percentage": 1.3
         },
         {
           "hour": 2,
           "count": 1,
-          "percentage": 1.4
+          "percentage": 1.3
         },
         {
           "hour": 3,
@@ -94,7 +94,7 @@
         {
           "hour": 5,
           "count": 1,
-          "percentage": 1.4
+          "percentage": 1.3
         },
         {
           "hour": 6,
@@ -119,7 +119,7 @@
         {
           "hour": 10,
           "count": 21,
-          "percentage": 30.4
+          "percentage": 26.9
         },
         {
           "hour": 11,
@@ -134,12 +134,12 @@
         {
           "hour": 13,
           "count": 31,
-          "percentage": 44.9
+          "percentage": 39.7
         },
         {
           "hour": 14,
           "count": 4,
-          "percentage": 5.8
+          "percentage": 5.1
         },
         {
           "hour": 15,
@@ -148,8 +148,8 @@
         },
         {
           "hour": 16,
-          "count": 0,
-          "percentage": 0
+          "count": 9,
+          "percentage": 11.5
         },
         {
           "hour": 17,
@@ -159,12 +159,12 @@
         {
           "hour": 18,
           "count": 3,
-          "percentage": 4.3
+          "percentage": 3.8
         },
         {
           "hour": 19,
           "count": 7,
-          "percentage": 10.1
+          "percentage": 9
         },
         {
           "hour": 20,
@@ -190,11 +190,164 @@
       "peakHour": {
         "hour": 13,
         "count": 31,
-        "percentage": 44.9
+        "percentage": 39.7
       },
-      "averageIntervalHours": 222.7,
+      "averageIntervalHours": 242.6,
       "medianIntervalHours": 179.6,
       "recentEvents": [
+        {
+          "id": "evt-in-29",
+          "type": "in",
+          "timestamp": "2026-12-09T07:50:39.000Z",
+          "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\132,000",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core Ultra 5 235 (14 Core, Up to 5.00GHz, 24MB Cache, 65W),Black",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive",
+            "video_controller": "AMD Radeon RX 6300 2GB GDDR6 (2DP), Low Profile",
+            "others": "Dell KB216 Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\132,000 | Dell Pro Slim Desktop QCS1250,Intel Core Ultra 5 235 (14 Core, Up to 5.00GHz, 24MB Cache, 65W),Black | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive | AMD Radeon RX 6300 2GB GDDR6 (2DP), Low Profile | Windows 11 Pro"
+        },
+        {
+          "id": "evt-in-30",
+          "type": "in",
+          "timestamp": "2026-12-09T07:50:39.000Z",
+          "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\110,000",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "Integrated Graphics",
+            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\110,000 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W) | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+        },
+        {
+          "id": "evt-in-31",
+          "type": "in",
+          "timestamp": "2026-12-09T07:50:39.000Z",
+          "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\110,000",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "Integrated Graphics",
+            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\110,000 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W) | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+        },
+        {
+          "id": "evt-in-32",
+          "type": "in",
+          "timestamp": "2026-12-09T07:50:39.000Z",
+          "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\126,500",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "Integrated Graphics",
+            "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+        },
+        {
+          "id": "evt-in-33",
+          "type": "in",
+          "timestamp": "2026-12-09T07:50:39.000Z",
+          "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\126,500",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "Integrated Graphics",
+            "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+        },
+        {
+          "id": "evt-in-34",
+          "type": "in",
+          "timestamp": "2026-12-09T07:50:39.000Z",
+          "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\126,500",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "Integrated Graphics",
+            "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+        },
+        {
+          "id": "evt-in-35",
+          "type": "in",
+          "timestamp": "2026-12-09T07:50:39.000Z",
+          "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\126,500",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "Integrated Graphics",
+            "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+        },
+        {
+          "id": "evt-in-36",
+          "type": "in",
+          "timestamp": "2026-12-09T07:50:39.000Z",
+          "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\126,500",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "Integrated Graphics",
+            "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+        },
+        {
+          "id": "evt-in-96",
+          "type": "in",
+          "timestamp": "2026-12-09T07:50:34.000Z",
+          "timestampJstStr": "2026-12-09T16:50:34.000+09:00",
+          "target": "dell_outlets_workstations",
+          "product": {
+            "price": "\\407,000",
+            "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+            "video_controller": "NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7",
+            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\407,000 | Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7 | Windows 11 Pro"
+        },
         {
           "id": "evt-in-94",
           "type": "in",
@@ -381,167 +534,14 @@
             "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 6E 2x2 AX211 Wireless Card"
           },
           "productSignature": "\\137,500 | Dell Pro Slim Desktop QCS1250,Intel Core Ultra 5 235 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive | Integrated Graphics | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-75",
-          "type": "in",
-          "timestamp": "2026-11-05T10:33:06.000Z",
-          "timestampJstStr": "2026-11-05T19:33:06.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\1,430,000",
-            "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285K (24 Core, Up to 5.70GHz, 36MB Cache, 125W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "128GB (4X32GB) Up to 5600MT/s DDR5 UDIMM ECC",
-            "hdd": "2x 2TB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX PRO 4500 Blackwell Workstation Edition (200W) 32GB GDDR7 (4DP)",
-            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-          },
-          "productSignature": "\\1,430,000 | Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285K (24 Core, Up to 5.70GHz, 36MB Cache, 125W) | 128GB (4X32GB) Up to 5600MT/s DDR5 UDIMM ECC | 2x 2TB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX PRO 4500 Blackwell Workstation Edition (200W) 32GB GDDR7 (4DP) | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-76",
-          "type": "in",
-          "timestamp": "2026-11-05T10:33:06.000Z",
-          "timestampJstStr": "2026-11-05T19:33:06.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\275,000",
-            "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "16GB (1X16GB) Up to 5600MT/s DDR5 UDIMM ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A1000 8GB GDDR6 (4 mDP to DP adapter)",
-            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-          },
-          "productSignature": "\\275,000 | Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 16GB (1X16GB) Up to 5600MT/s DDR5 UDIMM ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A1000 8GB GDDR6 (4 mDP to DP adapter) | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-15",
-          "type": "in",
-          "timestamp": "2026-10-27T04:52:14.000Z",
-          "timestampJstStr": "2026-10-27T13:52:14.000+09:00",
-          "target": "dell_outlets_desktops_biz",
-          "product": {
-            "price": "\\123,200",
-            "specifications": "Dell Pro 5 Micro Desktop P5M1260 Intel Core Ultra 5 335 (8 Core, Up to 4.60GHz, 12MB Cache, 25W, 47 PTOPS NPU)",
-            "os_office": "Windows 11 Pro",
-            "memory": "16GB (1X16GB) Up to 5600MT/s DDR5 SoDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive",
-            "video_controller": "Intel Integrated Graphics",
-            "others": "Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,Intel Wi-Fi 7 BE213 Wireless Card"
-          },
-          "productSignature": "\\123,200 | Dell Pro 5 Micro Desktop P5M1260 Intel Core Ultra 5 335 (8 Core, Up to 4.60GHz, 12MB Cache, 25W, 47 PTOPS NPU) | 16GB (1X16GB) Up to 5600MT/s DDR5 SoDIMM Non-ECC | 512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive | Intel Integrated Graphics | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-56",
-          "type": "in",
-          "timestamp": "2026-10-27T04:52:04.000Z",
-          "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-57",
-          "type": "in",
-          "timestamp": "2026-10-27T04:52:04.000Z",
-          "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-58",
-          "type": "in",
-          "timestamp": "2026-10-27T04:52:04.000Z",
-          "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-59",
-          "type": "in",
-          "timestamp": "2026-10-27T04:52:04.000Z",
-          "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-60",
-          "type": "in",
-          "timestamp": "2026-10-27T04:52:04.000Z",
-          "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
-        },
-        {
-          "id": "evt-in-61",
-          "type": "in",
-          "timestamp": "2026-10-27T04:52:04.000Z",
-          "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
         }
       ]
     },
     "stockOut": {
-      "totalRemoved": 69,
+      "totalRemoved": 70,
       "minDurationMinutes": 324,
       "medianDurationMinutes": 8819,
-      "averageDurationMinutes": 10548,
+      "averageDurationMinutes": 10524,
       "maxDurationMinutes": 41709,
       "durationBuckets": [
         {
@@ -556,28 +556,28 @@
           "minMinutes": 60,
           "maxMinutes": 360,
           "count": 8,
-          "percentage": 11.8
+          "percentage": 11.6
         },
         {
           "label": "6 〜 24 時間",
           "minMinutes": 360,
           "maxMinutes": 1440,
           "count": 3,
-          "percentage": 4.4
+          "percentage": 4.3
         },
         {
           "label": "1 〜 3 日",
           "minMinutes": 1440,
           "maxMinutes": 4320,
           "count": 9,
-          "percentage": 13.2
+          "percentage": 13
         },
         {
           "label": "3 日以上",
           "minMinutes": 4320,
           "maxMinutes": null,
-          "count": 48,
-          "percentage": 70.6
+          "count": 49,
+          "percentage": 71
         }
       ],
       "byDayOfWeek": [
@@ -593,42 +593,42 @@
           "dayName": "Mon",
           "dayNameJa": "月",
           "count": 9,
-          "percentage": 13
+          "percentage": 12.9
         },
         {
           "day": 2,
           "dayName": "Tue",
           "dayNameJa": "火",
           "count": 26,
-          "percentage": 37.7
+          "percentage": 37.1
         },
         {
           "day": 3,
           "dayName": "Wed",
           "dayNameJa": "水",
-          "count": 11,
-          "percentage": 15.9
+          "count": 12,
+          "percentage": 17.1
         },
         {
           "day": 4,
           "dayName": "Thu",
           "dayNameJa": "木",
           "count": 6,
-          "percentage": 8.7
+          "percentage": 8.6
         },
         {
           "day": 5,
           "dayName": "Fri",
           "dayNameJa": "金",
           "count": 11,
-          "percentage": 15.9
+          "percentage": 15.7
         },
         {
           "day": 6,
           "dayName": "Sat",
           "dayNameJa": "土",
           "count": 4,
-          "percentage": 5.8
+          "percentage": 5.7
         }
       ],
       "byHour": [
@@ -680,7 +680,7 @@
         {
           "hour": 9,
           "count": 5,
-          "percentage": 7.2
+          "percentage": 7.1
         },
         {
           "hour": 10,
@@ -700,7 +700,7 @@
         {
           "hour": 13,
           "count": 24,
-          "percentage": 34.8
+          "percentage": 34.3
         },
         {
           "hour": 14,
@@ -714,8 +714,8 @@
         },
         {
           "hour": 16,
-          "count": 10,
-          "percentage": 14.5
+          "count": 11,
+          "percentage": 15.7
         },
         {
           "hour": 17,
@@ -725,7 +725,7 @@
         {
           "hour": 18,
           "count": 4,
-          "percentage": 5.8
+          "percentage": 5.7
         },
         {
           "hour": 19,
@@ -754,6 +754,26 @@
         }
       ],
       "recentEvents": [
+        {
+          "id": "evt-out-95",
+          "type": "out",
+          "timestamp": "2026-12-09T07:50:34.000Z",
+          "timestampJstStr": "2026-12-09T16:50:34.000+09:00",
+          "target": "dell_outlets_workstations",
+          "product": {
+            "price": "\\264,000",
+            "specifications": "Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array",
+            "os_office": "Windows 11 Pro",
+            "memory": "32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+            "video_controller": "Intel Integrated Graphics",
+            "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\264,000 | Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array | 32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | Intel Integrated Graphics | Windows 11 Pro",
+          "stockInTimestamp": "2026-12-03T04:09:26.000Z",
+          "durationMinutes": 8861,
+          "durationHours": 147.7
+        },
         {
           "id": "evt-out-93",
           "type": "out",
@@ -1133,42 +1153,22 @@
           "stockInTimestamp": "2026-11-05T10:33:12.000Z",
           "durationMinutes": 805,
           "durationHours": 13.4
-        },
-        {
-          "id": "evt-out-74",
-          "type": "out",
-          "timestamp": "2026-11-02T00:35:35.000Z",
-          "timestampJstStr": "2026-11-02T09:35:35.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro",
-          "stockInTimestamp": "2026-10-27T04:52:04.000Z",
-          "durationMinutes": 8384,
-          "durationHours": 139.7
         }
       ]
     },
     "prediction": {
       "nextStockIn": {
         "recommendedDays": [
-          "水曜日 (36.2%)",
-          "火曜日 (34.8%)"
+          "水曜日 (43.6%)",
+          "火曜日 (30.8%)"
         ],
         "recommendedHours": [
           13,
           10,
-          19
+          16
         ],
         "confidence": "High",
-        "summary": "過去の傾向から、特に【水曜日 (36.2%)・火曜日 (34.8%)】の【13:00〜14:00、10:00〜11:00、19:00〜20:00 (JST)】に入荷が集中する傾向があります。"
+        "summary": "過去の傾向から、特に【水曜日 (43.6%)・火曜日 (30.8%)】の【13:00〜14:00、10:00〜11:00、16:00〜17:00 (JST)】に入荷が集中する傾向があります。"
       },
       "purchaseUrgency": {
         "fastSelloutMinutes": 324,
@@ -1183,20 +1183,20 @@
       "targetName": "dell_outlets_workstations",
       "currentStock": [
         {
-          "price": "\\264,000",
-          "specifications": "Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array",
+          "price": "\\407,000",
+          "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W)",
           "os_office": "Windows 11 Pro",
-          "memory": "32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC",
+          "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
           "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-          "video_controller": "Intel Integrated Graphics",
-          "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          "video_controller": "NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7",
+          "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
         }
       ],
-      "totalSnapshots": 29,
+      "totalSnapshots": 30,
       "firstSnapshotDate": "2026-09-12T08:04:28.000+09:00",
-      "lastSnapshotDate": "2026-12-03T13:09:26.000+09:00",
+      "lastSnapshotDate": "2026-12-09T16:50:34.000+09:00",
       "stockIn": {
-        "totalAdded": 47,
+        "totalAdded": 48,
         "byDayOfWeek": [
           {
             "day": 0,
@@ -1217,21 +1217,21 @@
             "dayName": "Tue",
             "dayNameJa": "火",
             "count": 20,
-            "percentage": 42.6
+            "percentage": 41.7
           },
           {
             "day": 3,
             "dayName": "Wed",
             "dayNameJa": "水",
-            "count": 17,
-            "percentage": 36.2
+            "count": 18,
+            "percentage": 37.5
           },
           {
             "day": 4,
             "dayName": "Thu",
             "dayNameJa": "木",
             "count": 10,
-            "percentage": 21.3
+            "percentage": 20.8
           },
           {
             "day": 5,
@@ -1252,7 +1252,7 @@
           "dayName": "Tue",
           "dayNameJa": "火",
           "count": 20,
-          "percentage": 42.6
+          "percentage": 41.7
         },
         "byHour": [
           {
@@ -1308,7 +1308,7 @@
           {
             "hour": 10,
             "count": 15,
-            "percentage": 31.9
+            "percentage": 31.3
           },
           {
             "hour": 11,
@@ -1323,7 +1323,7 @@
           {
             "hour": 13,
             "count": 27,
-            "percentage": 57.4
+            "percentage": 56.3
           },
           {
             "hour": 14,
@@ -1337,8 +1337,8 @@
           },
           {
             "hour": 16,
-            "count": 0,
-            "percentage": 0
+            "count": 1,
+            "percentage": 2.1
           },
           {
             "hour": 17,
@@ -1348,12 +1348,12 @@
           {
             "hour": 18,
             "count": 2,
-            "percentage": 4.3
+            "percentage": 4.2
           },
           {
             "hour": 19,
             "count": 2,
-            "percentage": 4.3
+            "percentage": 4.2
           },
           {
             "hour": 20,
@@ -1379,11 +1379,28 @@
         "peakHour": {
           "hour": 13,
           "count": 27,
-          "percentage": 57.4
+          "percentage": 56.3
         },
-        "averageIntervalHours": 231,
-        "medianIntervalHours": 206.9,
+        "averageIntervalHours": 221.7,
+        "medianIntervalHours": 192.1,
         "recentEvents": [
+          {
+            "id": "evt-in-96",
+            "type": "in",
+            "timestamp": "2026-12-09T07:50:34.000Z",
+            "timestampJstStr": "2026-12-09T16:50:34.000+09:00",
+            "target": "dell_outlets_workstations",
+            "product": {
+              "price": "\\407,000",
+              "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+              "video_controller": "NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7",
+              "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\407,000 | Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7 | Windows 11 Pro"
+          },
           {
             "id": "evt-in-94",
             "type": "in",
@@ -1706,31 +1723,14 @@
               "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
             },
             "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
-          },
-          {
-            "id": "evt-in-68",
-            "type": "in",
-            "timestamp": "2026-10-27T04:52:04.000Z",
-            "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-            "target": "dell_outlets_workstations",
-            "product": {
-              "price": "\\191,400",
-              "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-              "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-              "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-            },
-            "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro"
           }
         ]
       },
       "stockOut": {
-        "totalRemoved": 47,
+        "totalRemoved": 48,
         "minDurationMinutes": 324,
         "medianDurationMinutes": 8819,
-        "averageDurationMinutes": 13259,
+        "averageDurationMinutes": 13165,
         "maxDurationMinutes": 41709,
         "durationBuckets": [
           {
@@ -1752,21 +1752,21 @@
             "minMinutes": 360,
             "maxMinutes": 1440,
             "count": 1,
-            "percentage": 2.2
+            "percentage": 2.1
           },
           {
             "label": "1 〜 3 日",
             "minMinutes": 1440,
             "maxMinutes": 4320,
             "count": 5,
-            "percentage": 10.9
+            "percentage": 10.6
           },
           {
             "label": "3 日以上",
             "minMinutes": 4320,
             "maxMinutes": null,
-            "count": 38,
-            "percentage": 82.6
+            "count": 39,
+            "percentage": 83
           }
         ],
         "byDayOfWeek": [
@@ -1782,42 +1782,42 @@
             "dayName": "Mon",
             "dayNameJa": "月",
             "count": 7,
-            "percentage": 14.9
+            "percentage": 14.6
           },
           {
             "day": 2,
             "dayName": "Tue",
             "dayNameJa": "火",
             "count": 20,
-            "percentage": 42.6
+            "percentage": 41.7
           },
           {
             "day": 3,
             "dayName": "Wed",
             "dayNameJa": "水",
-            "count": 7,
-            "percentage": 14.9
+            "count": 8,
+            "percentage": 16.7
           },
           {
             "day": 4,
             "dayName": "Thu",
             "dayNameJa": "木",
             "count": 5,
-            "percentage": 10.6
+            "percentage": 10.4
           },
           {
             "day": 5,
             "dayName": "Fri",
             "dayNameJa": "金",
             "count": 6,
-            "percentage": 12.8
+            "percentage": 12.5
           },
           {
             "day": 6,
             "dayName": "Sat",
             "dayNameJa": "土",
             "count": 2,
-            "percentage": 4.3
+            "percentage": 4.2
           }
         ],
         "byHour": [
@@ -1874,12 +1874,12 @@
           {
             "hour": 10,
             "count": 2,
-            "percentage": 4.3
+            "percentage": 4.2
           },
           {
             "hour": 11,
             "count": 3,
-            "percentage": 6.4
+            "percentage": 6.3
           },
           {
             "hour": 12,
@@ -1889,12 +1889,12 @@
           {
             "hour": 13,
             "count": 22,
-            "percentage": 46.8
+            "percentage": 45.8
           },
           {
             "hour": 14,
             "count": 3,
-            "percentage": 6.4
+            "percentage": 6.3
           },
           {
             "hour": 15,
@@ -1903,18 +1903,18 @@
           },
           {
             "hour": 16,
-            "count": 3,
-            "percentage": 6.4
+            "count": 4,
+            "percentage": 8.3
           },
           {
             "hour": 17,
             "count": 2,
-            "percentage": 4.3
+            "percentage": 4.2
           },
           {
             "hour": 18,
             "count": 3,
-            "percentage": 6.4
+            "percentage": 6.3
           },
           {
             "hour": 19,
@@ -1929,7 +1929,7 @@
           {
             "hour": 21,
             "count": 2,
-            "percentage": 4.3
+            "percentage": 4.2
           },
           {
             "hour": 22,
@@ -1939,10 +1939,30 @@
           {
             "hour": 23,
             "count": 2,
-            "percentage": 4.3
+            "percentage": 4.2
           }
         ],
         "recentEvents": [
+          {
+            "id": "evt-out-95",
+            "type": "out",
+            "timestamp": "2026-12-09T07:50:34.000Z",
+            "timestampJstStr": "2026-12-09T16:50:34.000+09:00",
+            "target": "dell_outlets_workstations",
+            "product": {
+              "price": "\\264,000",
+              "specifications": "Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array",
+              "os_office": "Windows 11 Pro",
+              "memory": "32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+              "video_controller": "Intel Integrated Graphics",
+              "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\264,000 | Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch FHD+ (1920 x 1200) 60Hz 400-nits 45% NTSC Non-Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and Dual-array | 32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | Intel Integrated Graphics | Windows 11 Pro",
+            "stockInTimestamp": "2026-12-03T04:09:26.000Z",
+            "durationMinutes": 8861,
+            "durationHours": 147.7
+          },
           {
             "id": "evt-out-93",
             "type": "out",
@@ -2322,34 +2342,14 @@
             "stockInTimestamp": "2026-10-27T04:52:04.000Z",
             "durationMinutes": 2750,
             "durationHours": 45.8
-          },
-          {
-            "id": "evt-out-43",
-            "type": "out",
-            "timestamp": "2026-10-27T04:52:04.000Z",
-            "timestampJstStr": "2026-10-27T13:52:04.000+09:00",
-            "target": "dell_outlets_workstations",
-            "product": {
-              "price": "\\203,500",
-              "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-              "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-              "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-            },
-            "productSignature": "\\203,500 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro",
-            "stockInTimestamp": "2026-10-21T01:52:35.000Z",
-            "durationMinutes": 8819,
-            "durationHours": 147
           }
         ]
       },
       "prediction": {
         "nextStockIn": {
           "recommendedDays": [
-            "火曜日 (42.6%)",
-            "水曜日 (36.2%)"
+            "火曜日 (41.7%)",
+            "水曜日 (37.5%)"
           ],
           "recommendedHours": [
             13,
@@ -2357,7 +2357,7 @@
             18
           ],
           "confidence": "High",
-          "summary": "過去の傾向から、特に【火曜日 (42.6%)・水曜日 (36.2%)】の【13:00〜14:00、10:00〜11:00、18:00〜19:00 (JST)】に入荷が集中する傾向があります。"
+          "summary": "過去の傾向から、特に【火曜日 (41.7%)・水曜日 (37.5%)】の【13:00〜14:00、10:00〜11:00、18:00〜19:00 (JST)】に入荷が集中する傾向があります。"
         },
         "purchaseUrgency": {
           "fastSelloutMinutes": 324,
@@ -3103,12 +3103,85 @@
     },
     {
       "targetName": "dell_outlets_desktops_biz",
-      "currentStock": [],
-      "totalSnapshots": 18,
+      "currentStock": [
+        {
+          "price": "\\132,000",
+          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core Ultra 5 235 (14 Core, Up to 5.00GHz, 24MB Cache, 65W),Black",
+          "os_office": "Windows 11 Pro",
+          "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+          "hdd": "512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive",
+          "video_controller": "AMD Radeon RX 6300 2GB GDDR6 (2DP), Low Profile",
+          "others": "Dell KB216 Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+        },
+        {
+          "price": "\\110,000",
+          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+          "os_office": "Windows 11 Pro",
+          "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+          "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+          "video_controller": "Integrated Graphics",
+          "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+        },
+        {
+          "price": "\\110,000",
+          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+          "os_office": "Windows 11 Pro",
+          "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+          "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+          "video_controller": "Integrated Graphics",
+          "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+        },
+        {
+          "price": "\\126,500",
+          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+          "os_office": "Windows 11 Pro",
+          "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+          "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+          "video_controller": "Integrated Graphics",
+          "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+        },
+        {
+          "price": "\\126,500",
+          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+          "os_office": "Windows 11 Pro",
+          "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+          "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+          "video_controller": "Integrated Graphics",
+          "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+        },
+        {
+          "price": "\\126,500",
+          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+          "os_office": "Windows 11 Pro",
+          "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+          "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+          "video_controller": "Integrated Graphics",
+          "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+        },
+        {
+          "price": "\\126,500",
+          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+          "os_office": "Windows 11 Pro",
+          "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+          "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+          "video_controller": "Integrated Graphics",
+          "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+        },
+        {
+          "price": "\\126,500",
+          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+          "os_office": "Windows 11 Pro",
+          "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+          "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+          "video_controller": "Integrated Graphics",
+          "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+        }
+      ],
+      "totalSnapshots": 19,
       "firstSnapshotDate": "2026-09-12T08:04:38.000+09:00",
-      "lastSnapshotDate": "2026-11-12T16:34:35.000+09:00",
+      "lastSnapshotDate": "2026-12-09T16:50:39.000+09:00",
       "stockIn": {
-        "totalAdded": 14,
+        "totalAdded": 22,
         "byDayOfWeek": [
           {
             "day": 0,
@@ -3129,21 +3202,21 @@
             "dayName": "Tue",
             "dayNameJa": "火",
             "count": 3,
-            "percentage": 21.4
+            "percentage": 13.6
           },
           {
             "day": 3,
             "dayName": "Wed",
             "dayNameJa": "水",
-            "count": 4,
-            "percentage": 28.6
+            "count": 12,
+            "percentage": 54.5
           },
           {
             "day": 4,
             "dayName": "Thu",
             "dayNameJa": "木",
             "count": 5,
-            "percentage": 35.7
+            "percentage": 22.7
           },
           {
             "day": 5,
@@ -3157,14 +3230,14 @@
             "dayName": "Sat",
             "dayNameJa": "土",
             "count": 2,
-            "percentage": 14.3
+            "percentage": 9.1
           }
         ],
         "peakDay": {
-          "dayName": "Thu",
-          "dayNameJa": "木",
-          "count": 5,
-          "percentage": 35.7
+          "dayName": "Wed",
+          "dayNameJa": "水",
+          "count": 12,
+          "percentage": 54.5
         },
         "byHour": [
           {
@@ -3175,12 +3248,12 @@
           {
             "hour": 1,
             "count": 1,
-            "percentage": 7.1
+            "percentage": 4.5
           },
           {
             "hour": 2,
             "count": 1,
-            "percentage": 7.1
+            "percentage": 4.5
           },
           {
             "hour": 3,
@@ -3220,7 +3293,7 @@
           {
             "hour": 10,
             "count": 4,
-            "percentage": 28.6
+            "percentage": 18.2
           },
           {
             "hour": 11,
@@ -3235,12 +3308,12 @@
           {
             "hour": 13,
             "count": 1,
-            "percentage": 7.1
+            "percentage": 4.5
           },
           {
             "hour": 14,
             "count": 1,
-            "percentage": 7.1
+            "percentage": 4.5
           },
           {
             "hour": 15,
@@ -3249,8 +3322,8 @@
           },
           {
             "hour": 16,
-            "count": 0,
-            "percentage": 0
+            "count": 8,
+            "percentage": 36.4
           },
           {
             "hour": 17,
@@ -3260,12 +3333,12 @@
           {
             "hour": 18,
             "count": 1,
-            "percentage": 7.1
+            "percentage": 4.5
           },
           {
             "hour": 19,
             "count": 5,
-            "percentage": 35.7
+            "percentage": 22.7
           },
           {
             "hour": 20,
@@ -3289,13 +3362,149 @@
           }
         ],
         "peakHour": {
-          "hour": 19,
-          "count": 5,
-          "percentage": 35.7
+          "hour": 16,
+          "count": 8,
+          "percentage": 36.4
         },
-        "averageIntervalHours": 224.6,
-        "medianIntervalHours": 157,
+        "averageIntervalHours": 291.7,
+        "medianIntervalHours": 167.1,
         "recentEvents": [
+          {
+            "id": "evt-in-29",
+            "type": "in",
+            "timestamp": "2026-12-09T07:50:39.000Z",
+            "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\132,000",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core Ultra 5 235 (14 Core, Up to 5.00GHz, 24MB Cache, 65W),Black",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive",
+              "video_controller": "AMD Radeon RX 6300 2GB GDDR6 (2DP), Low Profile",
+              "others": "Dell KB216 Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\132,000 | Dell Pro Slim Desktop QCS1250,Intel Core Ultra 5 235 (14 Core, Up to 5.00GHz, 24MB Cache, 65W),Black | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive | AMD Radeon RX 6300 2GB GDDR6 (2DP), Low Profile | Windows 11 Pro"
+          },
+          {
+            "id": "evt-in-30",
+            "type": "in",
+            "timestamp": "2026-12-09T07:50:39.000Z",
+            "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\110,000",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "Integrated Graphics",
+              "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\110,000 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W) | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+          },
+          {
+            "id": "evt-in-31",
+            "type": "in",
+            "timestamp": "2026-12-09T07:50:39.000Z",
+            "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\110,000",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "Integrated Graphics",
+              "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\110,000 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W) | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+          },
+          {
+            "id": "evt-in-32",
+            "type": "in",
+            "timestamp": "2026-12-09T07:50:39.000Z",
+            "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\126,500",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "Integrated Graphics",
+              "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+          },
+          {
+            "id": "evt-in-33",
+            "type": "in",
+            "timestamp": "2026-12-09T07:50:39.000Z",
+            "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\126,500",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "Integrated Graphics",
+              "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+          },
+          {
+            "id": "evt-in-34",
+            "type": "in",
+            "timestamp": "2026-12-09T07:50:39.000Z",
+            "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\126,500",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "Integrated Graphics",
+              "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+          },
+          {
+            "id": "evt-in-35",
+            "type": "in",
+            "timestamp": "2026-12-09T07:50:39.000Z",
+            "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\126,500",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "Integrated Graphics",
+              "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+          },
+          {
+            "id": "evt-in-36",
+            "type": "in",
+            "timestamp": "2026-12-09T07:50:39.000Z",
+            "timestampJstStr": "2026-12-09T16:50:39.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\126,500",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "Integrated Graphics",
+              "others": "Black,Dell KM5221W Pro Japanese Copilot key Black Keyboard and Mouse,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\126,500 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i5-14500 (14 Core, Up to 5.00GHz, 24MB Cache, 65W) | 16GB (1X16GB) Up to 4800MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro"
+          },
           {
             "id": "evt-in-27",
             "type": "in",
@@ -3488,40 +3697,6 @@
             "type": "in",
             "timestamp": "2026-09-25T16:51:46.000Z",
             "timestampJstStr": "2026-09-26T01:51:46.000+09:00",
-            "target": "dell_outlets_desktops_biz",
-            "product": {
-              "price": "\\159,500",
-              "specifications": "Dell Pro Slim Plus Desktop QBS1250,Intel Core Ultra 5 225 (10 Core, Up to 4.90GHz, 20MB Cache, 65W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "16GB (1X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-              "hdd": "1TB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
-              "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP), Half Height",
-              "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-            },
-            "productSignature": "\\159,500 | Dell Pro Slim Plus Desktop QBS1250,Intel Core Ultra 5 225 (10 Core, Up to 4.90GHz, 20MB Cache, 65W) | 16GB (1X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 1TB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP), Half Height | Windows 11 Pro"
-          },
-          {
-            "id": "evt-in-3",
-            "type": "in",
-            "timestamp": "2026-09-18T17:48:08.000Z",
-            "timestampJstStr": "2026-09-19T02:48:08.000+09:00",
-            "target": "dell_outlets_desktops_biz",
-            "product": {
-              "price": "\\121,000",
-              "specifications": "Dell Pro Micro Desktop QCM1250,Intel Core Ultra 5 235T (14 Core, Up to 5.00GHz, 24MB Cache, 35W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "16GB (1X16GB) Up to 5600MT/s DDR5 SoDIMM Non-ECC",
-              "hdd": "512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive",
-              "video_controller": "Integrated Graphics",
-              "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-            },
-            "productSignature": "\\121,000 | Dell Pro Micro Desktop QCM1250,Intel Core Ultra 5 235T (14 Core, Up to 5.00GHz, 24MB Cache, 35W) | 16GB (1X16GB) Up to 5600MT/s DDR5 SoDIMM Non-ECC | 512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive | Integrated Graphics | Windows 11 Pro"
-          },
-          {
-            "id": "evt-in-1",
-            "type": "in",
-            "timestamp": "2026-09-15T05:57:21.000Z",
-            "timestampJstStr": "2026-09-15T14:57:21.000+09:00",
             "target": "dell_outlets_desktops_biz",
             "product": {
               "price": "\\159,500",
@@ -4038,16 +4213,16 @@
       "prediction": {
         "nextStockIn": {
           "recommendedDays": [
-            "木曜日 (35.7%)",
-            "水曜日 (28.6%)"
+            "水曜日 (54.5%)",
+            "木曜日 (22.7%)"
           ],
           "recommendedHours": [
+            16,
             19,
-            10,
-            1
+            10
           ],
-          "confidence": "Medium",
-          "summary": "過去の傾向から、特に【木曜日 (35.7%)・水曜日 (28.6%)】の【19:00〜20:00、10:00〜11:00、1:00〜2:00 (JST)】に入荷が集中する傾向があります。"
+          "confidence": "High",
+          "summary": "過去の傾向から、特に【水曜日 (54.5%)・木曜日 (22.7%)】の【16:00〜17:00、19:00〜20:00、10:00〜11:00 (JST)】に入荷が集中する傾向があります。"
         },
         "purchaseUrgency": {
           "fastSelloutMinutes": 324,
