@@ -1,11 +1,11 @@
 {
-  "generatedAtJst": "2026-12-10T20:28:04.338+09:00",
+  "generatedAtJst": "2026-12-11T13:39:08.293+09:00",
   "repository": "sun-flat-yamada/automate-mon-webpage",
   "overall": {
-    "totalSnapshots": 64,
-    "currentStockCount": 2,
+    "totalSnapshots": 65,
+    "currentStockCount": 0,
     "firstSnapshotDate": "2026-09-12T08:04:28.000+09:00",
-    "lastSnapshotDate": "2026-12-10T20:28:00.000+09:00",
+    "lastSnapshotDate": "2026-12-11T13:39:04.000+09:00",
     "stockIn": {
       "totalAdded": 78,
       "byDayOfWeek": [
@@ -538,10 +538,10 @@
       ]
     },
     "stockOut": {
-      "totalRemoved": 77,
+      "totalRemoved": 79,
       "minDurationMinutes": 324,
-      "medianDurationMinutes": 8588.5,
-      "averageDurationMinutes": 9659,
+      "medianDurationMinutes": 7759.5,
+      "averageDurationMinutes": 9480,
       "maxDurationMinutes": 41709,
       "durationBuckets": [
         {
@@ -556,28 +556,28 @@
           "minMinutes": 60,
           "maxMinutes": 360,
           "count": 8,
-          "percentage": 10.5
+          "percentage": 10.3
         },
         {
           "label": "6 〜 24 時間",
           "minMinutes": 360,
           "maxMinutes": 1440,
           "count": 8,
-          "percentage": 10.5
+          "percentage": 10.3
         },
         {
           "label": "1 〜 3 日",
           "minMinutes": 1440,
           "maxMinutes": 4320,
-          "count": 11,
-          "percentage": 14.5
+          "count": 13,
+          "percentage": 16.7
         },
         {
           "label": "3 日以上",
           "minMinutes": 4320,
           "maxMinutes": null,
           "count": 49,
-          "percentage": 64.5
+          "percentage": 62.8
         }
       ],
       "byDayOfWeek": [
@@ -586,49 +586,49 @@
           "dayName": "Sun",
           "dayNameJa": "日",
           "count": 2,
-          "percentage": 2.6
+          "percentage": 2.5
         },
         {
           "day": 1,
           "dayName": "Mon",
           "dayNameJa": "月",
           "count": 9,
-          "percentage": 11.7
+          "percentage": 11.4
         },
         {
           "day": 2,
           "dayName": "Tue",
           "dayNameJa": "火",
           "count": 26,
-          "percentage": 33.8
+          "percentage": 32.9
         },
         {
           "day": 3,
           "dayName": "Wed",
           "dayNameJa": "水",
           "count": 12,
-          "percentage": 15.6
+          "percentage": 15.2
         },
         {
           "day": 4,
           "dayName": "Thu",
           "dayNameJa": "木",
           "count": 13,
-          "percentage": 16.9
+          "percentage": 16.5
         },
         {
           "day": 5,
           "dayName": "Fri",
           "dayNameJa": "金",
-          "count": 11,
-          "percentage": 14.3
+          "count": 13,
+          "percentage": 16.5
         },
         {
           "day": 6,
           "dayName": "Sat",
           "dayNameJa": "土",
           "count": 4,
-          "percentage": 5.2
+          "percentage": 5.1
         }
       ],
       "byHour": [
@@ -675,22 +675,22 @@
         {
           "hour": 8,
           "count": 6,
-          "percentage": 7.8
+          "percentage": 7.6
         },
         {
           "hour": 9,
           "count": 5,
-          "percentage": 6.5
+          "percentage": 6.3
         },
         {
           "hour": 10,
           "count": 3,
-          "percentage": 3.9
+          "percentage": 3.8
         },
         {
           "hour": 11,
           "count": 3,
-          "percentage": 3.9
+          "percentage": 3.8
         },
         {
           "hour": 12,
@@ -699,33 +699,33 @@
         },
         {
           "hour": 13,
-          "count": 24,
-          "percentage": 31.2
+          "count": 26,
+          "percentage": 32.9
         },
         {
           "hour": 14,
           "count": 3,
-          "percentage": 3.9
+          "percentage": 3.8
         },
         {
           "hour": 15,
           "count": 2,
-          "percentage": 2.6
+          "percentage": 2.5
         },
         {
           "hour": 16,
           "count": 11,
-          "percentage": 14.3
+          "percentage": 13.9
         },
         {
           "hour": 17,
           "count": 2,
-          "percentage": 2.6
+          "percentage": 2.5
         },
         {
           "hour": 18,
           "count": 4,
-          "percentage": 5.2
+          "percentage": 5.1
         },
         {
           "hour": 19,
@@ -735,12 +735,12 @@
         {
           "hour": 20,
           "count": 4,
-          "percentage": 5.2
+          "percentage": 5.1
         },
         {
           "hour": 21,
           "count": 2,
-          "percentage": 2.6
+          "percentage": 2.5
         },
         {
           "hour": 22,
@@ -750,10 +750,50 @@
         {
           "hour": 23,
           "count": 3,
-          "percentage": 3.9
+          "percentage": 3.8
         }
       ],
       "recentEvents": [
+        {
+          "id": "evt-out-43",
+          "type": "out",
+          "timestamp": "2026-12-11T04:39:04.000Z",
+          "timestampJstStr": "2026-12-11T13:39:04.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\110,000",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "Integrated Graphics",
+            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\110,000 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W) | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro",
+          "stockInTimestamp": "2026-12-09T07:50:39.000Z",
+          "durationMinutes": 2688,
+          "durationHours": 44.8
+        },
+        {
+          "id": "evt-out-44",
+          "type": "out",
+          "timestamp": "2026-12-11T04:39:04.000Z",
+          "timestampJstStr": "2026-12-11T13:39:04.000+09:00",
+          "target": "dell_outlets_desktops_biz",
+          "product": {
+            "price": "\\110,000",
+            "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "Integrated Graphics",
+            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\110,000 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W) | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro",
+          "stockInTimestamp": "2026-12-09T07:50:39.000Z",
+          "durationMinutes": 2688,
+          "durationHours": 44.8
+        },
         {
           "id": "evt-out-42",
           "type": "out",
@@ -1113,46 +1153,6 @@
           "stockInTimestamp": "2026-11-10T09:27:45.000Z",
           "durationMinutes": 6033,
           "durationHours": 100.5
-        },
-        {
-          "id": "evt-out-81",
-          "type": "out",
-          "timestamp": "2026-11-12T16:41:27.000Z",
-          "timestampJstStr": "2026-11-13T01:41:27.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro",
-          "stockInTimestamp": "2026-10-27T04:52:04.000Z",
-          "durationMinutes": 23749,
-          "durationHours": 395.8
-        },
-        {
-          "id": "evt-out-28",
-          "type": "out",
-          "timestamp": "2026-11-12T07:34:35.000Z",
-          "timestampJstStr": "2026-11-12T16:34:35.000+09:00",
-          "target": "dell_outlets_desktops_biz",
-          "product": {
-            "price": "\\198,000",
-            "specifications": "Dell Pro Slim Plus Desktop QBS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive",
-            "video_controller": "Integrated Graphics",
-            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-          },
-          "productSignature": "\\198,000 | Dell Pro Slim Plus Desktop QBS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive | Integrated Graphics | Windows 11 Pro",
-          "stockInTimestamp": "2026-11-10T09:27:51.000Z",
-          "durationMinutes": 2767,
-          "durationHours": 46.1
         }
       ]
     },
@@ -1172,9 +1172,9 @@
       },
       "purchaseUrgency": {
         "fastSelloutMinutes": 324,
-        "medianSelloutHours": 143.1,
-        "recommendedCheckHours": 71.6,
-        "summary": "人気商品は入荷から最短【5.4時間】で完売しており、通常の在庫も中央値として約【143.1時間】で売り切れています。入荷通知を受信後【71.6時間以内】の確認・購入判断を推奨します。"
+        "medianSelloutHours": 129.3,
+        "recommendedCheckHours": 64.7,
+        "summary": "人気商品は入荷から最短【5.4時間】で完売しており、通常の在庫も中央値として約【129.3時間】で売り切れています。入荷通知を受信後【64.7時間以内】の確認・購入判断を推奨します。"
       }
     }
   },
@@ -3093,29 +3093,10 @@
     },
     {
       "targetName": "dell_outlets_desktops_biz",
-      "currentStock": [
-        {
-          "price": "\\110,000",
-          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
-          "os_office": "Windows 11 Pro",
-          "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-          "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
-          "video_controller": "Integrated Graphics",
-          "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-        },
-        {
-          "price": "\\110,000",
-          "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
-          "os_office": "Windows 11 Pro",
-          "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-          "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
-          "video_controller": "Integrated Graphics",
-          "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-        }
-      ],
-      "totalSnapshots": 21,
+      "currentStock": [],
+      "totalSnapshots": 22,
       "firstSnapshotDate": "2026-09-12T08:04:38.000+09:00",
-      "lastSnapshotDate": "2026-12-10T20:28:00.000+09:00",
+      "lastSnapshotDate": "2026-12-11T13:39:04.000+09:00",
       "stockIn": {
         "totalAdded": 22,
         "byDayOfWeek": [
@@ -3648,10 +3629,10 @@
         ]
       },
       "stockOut": {
-        "totalRemoved": 20,
+        "totalRemoved": 22,
         "minDurationMinutes": 324,
         "medianDurationMinutes": 922,
-        "averageDurationMinutes": 1775,
+        "averageDurationMinutes": 1858,
         "maxDurationMinutes": 7135,
         "durationBuckets": [
           {
@@ -3666,28 +3647,28 @@
             "minMinutes": 60,
             "maxMinutes": 360,
             "count": 6,
-            "percentage": 30
+            "percentage": 27.3
           },
           {
             "label": "6 〜 24 時間",
             "minMinutes": 360,
             "maxMinutes": 1440,
             "count": 7,
-            "percentage": 35
+            "percentage": 31.8
           },
           {
             "label": "1 〜 3 日",
             "minMinutes": 1440,
             "maxMinutes": 4320,
-            "count": 4,
-            "percentage": 20
+            "count": 6,
+            "percentage": 27.3
           },
           {
             "label": "3 日以上",
             "minMinutes": 4320,
             "maxMinutes": null,
             "count": 3,
-            "percentage": 15
+            "percentage": 13.6
           }
         ],
         "byDayOfWeek": [
@@ -3696,49 +3677,49 @@
             "dayName": "Sun",
             "dayNameJa": "日",
             "count": 1,
-            "percentage": 5
+            "percentage": 4.5
           },
           {
             "day": 1,
             "dayName": "Mon",
             "dayNameJa": "月",
             "count": 1,
-            "percentage": 5
+            "percentage": 4.5
           },
           {
             "day": 2,
             "dayName": "Tue",
             "dayNameJa": "火",
             "count": 4,
-            "percentage": 20
+            "percentage": 18.2
           },
           {
             "day": 3,
             "dayName": "Wed",
             "dayNameJa": "水",
             "count": 4,
-            "percentage": 20
+            "percentage": 18.2
           },
           {
             "day": 4,
             "dayName": "Thu",
             "dayNameJa": "木",
             "count": 7,
-            "percentage": 35
+            "percentage": 31.8
           },
           {
             "day": 5,
             "dayName": "Fri",
             "dayNameJa": "金",
-            "count": 2,
-            "percentage": 10
+            "count": 4,
+            "percentage": 18.2
           },
           {
             "day": 6,
             "dayName": "Sat",
             "dayNameJa": "土",
             "count": 1,
-            "percentage": 5
+            "percentage": 4.5
           }
         ],
         "byHour": [
@@ -3785,17 +3766,17 @@
           {
             "hour": 8,
             "count": 6,
-            "percentage": 30
+            "percentage": 27.3
           },
           {
             "hour": 9,
             "count": 1,
-            "percentage": 5
+            "percentage": 4.5
           },
           {
             "hour": 10,
             "count": 1,
-            "percentage": 5
+            "percentage": 4.5
           },
           {
             "hour": 11,
@@ -3809,8 +3790,8 @@
           },
           {
             "hour": 13,
-            "count": 0,
-            "percentage": 0
+            "count": 2,
+            "percentage": 9.1
           },
           {
             "hour": 14,
@@ -3820,12 +3801,12 @@
           {
             "hour": 15,
             "count": 2,
-            "percentage": 10
+            "percentage": 9.1
           },
           {
             "hour": 16,
             "count": 5,
-            "percentage": 25
+            "percentage": 22.7
           },
           {
             "hour": 17,
@@ -3835,17 +3816,17 @@
           {
             "hour": 18,
             "count": 1,
-            "percentage": 5
+            "percentage": 4.5
           },
           {
             "hour": 19,
             "count": 1,
-            "percentage": 5
+            "percentage": 4.5
           },
           {
             "hour": 20,
             "count": 2,
-            "percentage": 10
+            "percentage": 9.1
           },
           {
             "hour": 21,
@@ -3860,10 +3841,50 @@
           {
             "hour": 23,
             "count": 1,
-            "percentage": 5
+            "percentage": 4.5
           }
         ],
         "recentEvents": [
+          {
+            "id": "evt-out-43",
+            "type": "out",
+            "timestamp": "2026-12-11T04:39:04.000Z",
+            "timestampJstStr": "2026-12-11T13:39:04.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\110,000",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "Integrated Graphics",
+              "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\110,000 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W) | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro",
+            "stockInTimestamp": "2026-12-09T07:50:39.000Z",
+            "durationMinutes": 2688,
+            "durationHours": 44.8
+          },
+          {
+            "id": "evt-out-44",
+            "type": "out",
+            "timestamp": "2026-12-11T04:39:04.000Z",
+            "timestampJstStr": "2026-12-11T13:39:04.000+09:00",
+            "target": "dell_outlets_desktops_biz",
+            "product": {
+              "price": "\\110,000",
+              "specifications": "Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "Integrated Graphics",
+              "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\110,000 | Dell Pro Slim Desktop QCS1250,Intel Core 14th Generation i3-14100 (Quad Core, Up to 4.70GHz, 12MB Cache, 60W) | 16GB (2X8GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | Integrated Graphics | Windows 11 Pro",
+            "stockInTimestamp": "2026-12-09T07:50:39.000Z",
+            "durationMinutes": 2688,
+            "durationHours": 44.8
+          },
           {
             "id": "evt-out-42",
             "type": "out",
@@ -4223,46 +4244,6 @@
             "stockInTimestamp": "2026-09-25T16:51:46.000Z",
             "durationMinutes": 2285,
             "durationHours": 38.1
-          },
-          {
-            "id": "evt-out-4",
-            "type": "out",
-            "timestamp": "2026-09-19T06:29:44.000Z",
-            "timestampJstStr": "2026-09-19T15:29:44.000+09:00",
-            "target": "dell_outlets_desktops_biz",
-            "product": {
-              "price": "\\121,000",
-              "specifications": "Dell Pro Micro Desktop QCM1250,Intel Core Ultra 5 235T (14 Core, Up to 5.00GHz, 24MB Cache, 35W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "16GB (1X16GB) Up to 5600MT/s DDR5 SoDIMM Non-ECC",
-              "hdd": "512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive",
-              "video_controller": "Integrated Graphics",
-              "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-            },
-            "productSignature": "\\121,000 | Dell Pro Micro Desktop QCM1250,Intel Core Ultra 5 235T (14 Core, Up to 5.00GHz, 24MB Cache, 35W) | 16GB (1X16GB) Up to 5600MT/s DDR5 SoDIMM Non-ECC | 512GB PCIe M.2 NVMe QLC Gen 4 Class 25 Solid State Drive | Integrated Graphics | Windows 11 Pro",
-            "stockInTimestamp": "2026-09-18T17:48:08.000Z",
-            "durationMinutes": 762,
-            "durationHours": 12.7
-          },
-          {
-            "id": "evt-out-2",
-            "type": "out",
-            "timestamp": "2026-09-15T11:35:41.000Z",
-            "timestampJstStr": "2026-09-15T20:35:41.000+09:00",
-            "target": "dell_outlets_desktops_biz",
-            "product": {
-              "price": "\\159,500",
-              "specifications": "Dell Pro Slim Plus Desktop QBS1250,Intel Core Ultra 5 225 (10 Core, Up to 4.90GHz, 20MB Cache, 65W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "16GB (1X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-              "hdd": "1TB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
-              "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP), Half Height",
-              "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-            },
-            "productSignature": "\\159,500 | Dell Pro Slim Plus Desktop QBS1250,Intel Core Ultra 5 225 (10 Core, Up to 4.90GHz, 20MB Cache, 65W) | 16GB (1X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 1TB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP), Half Height | Windows 11 Pro",
-            "stockInTimestamp": "2026-09-15T05:57:21.000Z",
-            "durationMinutes": 338,
-            "durationHours": 5.6
           }
         ]
       },
