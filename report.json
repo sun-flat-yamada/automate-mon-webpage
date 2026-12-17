@@ -1,11 +1,11 @@
 {
-  "generatedAtJst": "2026-12-17T07:17:10.424+09:00",
+  "generatedAtJst": "2026-12-17T11:42:18.737+09:00",
   "repository": "sun-flat-yamada/automate-mon-webpage",
   "overall": {
-    "totalSnapshots": 67,
-    "currentStockCount": 2,
+    "totalSnapshots": 68,
+    "currentStockCount": 1,
     "firstSnapshotDate": "2026-09-12T08:04:28.000+09:00",
-    "lastSnapshotDate": "2026-12-17T07:17:06.000+09:00",
+    "lastSnapshotDate": "2026-12-17T11:42:14.000+09:00",
     "stockIn": {
       "totalAdded": 80,
       "byDayOfWeek": [
@@ -538,10 +538,10 @@
       ]
     },
     "stockOut": {
-      "totalRemoved": 79,
+      "totalRemoved": 80,
       "minDurationMinutes": 324,
-      "medianDurationMinutes": 7759.5,
-      "averageDurationMinutes": 9480,
+      "medianDurationMinutes": 7135,
+      "averageDurationMinutes": 9370,
       "maxDurationMinutes": 41709,
       "durationBuckets": [
         {
@@ -556,28 +556,28 @@
           "minMinutes": 60,
           "maxMinutes": 360,
           "count": 8,
-          "percentage": 10.3
+          "percentage": 10.1
         },
         {
           "label": "6 〜 24 時間",
           "minMinutes": 360,
           "maxMinutes": 1440,
-          "count": 8,
-          "percentage": 10.3
+          "count": 9,
+          "percentage": 11.4
         },
         {
           "label": "1 〜 3 日",
           "minMinutes": 1440,
           "maxMinutes": 4320,
           "count": 13,
-          "percentage": 16.7
+          "percentage": 16.5
         },
         {
           "label": "3 日以上",
           "minMinutes": 4320,
           "maxMinutes": null,
           "count": 49,
-          "percentage": 62.8
+          "percentage": 62
         }
       ],
       "byDayOfWeek": [
@@ -593,42 +593,42 @@
           "dayName": "Mon",
           "dayNameJa": "月",
           "count": 9,
-          "percentage": 11.4
+          "percentage": 11.3
         },
         {
           "day": 2,
           "dayName": "Tue",
           "dayNameJa": "火",
           "count": 26,
-          "percentage": 32.9
+          "percentage": 32.5
         },
         {
           "day": 3,
           "dayName": "Wed",
           "dayNameJa": "水",
           "count": 12,
-          "percentage": 15.2
+          "percentage": 15
         },
         {
           "day": 4,
           "dayName": "Thu",
           "dayNameJa": "木",
-          "count": 13,
-          "percentage": 16.5
+          "count": 14,
+          "percentage": 17.5
         },
         {
           "day": 5,
           "dayName": "Fri",
           "dayNameJa": "金",
           "count": 13,
-          "percentage": 16.5
+          "percentage": 16.3
         },
         {
           "day": 6,
           "dayName": "Sat",
           "dayNameJa": "土",
           "count": 4,
-          "percentage": 5.1
+          "percentage": 5
         }
       ],
       "byHour": [
@@ -675,7 +675,7 @@
         {
           "hour": 8,
           "count": 6,
-          "percentage": 7.6
+          "percentage": 7.5
         },
         {
           "hour": 9,
@@ -689,8 +689,8 @@
         },
         {
           "hour": 11,
-          "count": 3,
-          "percentage": 3.8
+          "count": 4,
+          "percentage": 5
         },
         {
           "hour": 12,
@@ -700,7 +700,7 @@
         {
           "hour": 13,
           "count": 26,
-          "percentage": 32.9
+          "percentage": 32.5
         },
         {
           "hour": 14,
@@ -715,7 +715,7 @@
         {
           "hour": 16,
           "count": 11,
-          "percentage": 13.9
+          "percentage": 13.8
         },
         {
           "hour": 17,
@@ -725,7 +725,7 @@
         {
           "hour": 18,
           "count": 4,
-          "percentage": 5.1
+          "percentage": 5
         },
         {
           "hour": 19,
@@ -735,7 +735,7 @@
         {
           "hour": 20,
           "count": 4,
-          "percentage": 5.1
+          "percentage": 5
         },
         {
           "hour": 21,
@@ -754,6 +754,26 @@
         }
       ],
       "recentEvents": [
+        {
+          "id": "evt-out-100",
+          "type": "out",
+          "timestamp": "2026-12-17T02:42:14.000Z",
+          "timestampJstStr": "2026-12-17T11:42:14.000+09:00",
+          "target": "dell_outlets_workstations",
+          "product": {
+            "price": "\\341,000",
+            "specifications": "Dell Pro Precision 5 Series 16 Laptop PW516261,Intel Core Ultra 7 366H (16 Core, Up to 4.80GHz, 18MB Cache, 25W, 50 PTOPS NPU),16 inch WUXGA (1920x1200) Anti-Glare 400-nits Non-Touch Display, WLAN Capable,FHD HDR RGB Camera with Shutter, Temporal Noise Re",
+            "os_office": "Windows 11 Pro",
+            "memory": "32GB (1X32GB) LPCAMM2, 8533 MT/s, Dual-Channel",
+            "hdd": "1TB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+            "video_controller": "NVIDIA RTX PRO 1000 Blackwell 8GB GDDR7",
+            "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable, Long Life Cycle),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE211 Wireless Card"
+          },
+          "productSignature": "\\341,000 | Dell Pro Precision 5 Series 16 Laptop PW516261,Intel Core Ultra 7 366H (16 Core, Up to 4.80GHz, 18MB Cache, 25W, 50 PTOPS NPU),16 inch WUXGA (1920x1200) Anti-Glare 400-nits Non-Touch Display, WLAN Capable,FHD HDR RGB Camera with Shutter, Temporal Noise Re | 32GB (1X32GB) LPCAMM2, 8533 MT/s, Dual-Channel | 1TB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | NVIDIA RTX PRO 1000 Blackwell 8GB GDDR7 | Windows 11 Pro",
+          "stockInTimestamp": "2026-12-16T14:02:40.000Z",
+          "durationMinutes": 760,
+          "durationHours": 12.7
+        },
         {
           "id": "evt-out-43",
           "type": "out",
@@ -1133,26 +1153,6 @@
           "stockInTimestamp": "2026-10-27T04:52:04.000Z",
           "durationMinutes": 28666,
           "durationHours": 477.8
-        },
-        {
-          "id": "evt-out-82",
-          "type": "out",
-          "timestamp": "2026-11-14T14:00:16.000Z",
-          "timestampJstStr": "2026-11-14T23:00:16.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\528,000",
-            "specifications": "Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch UHD+ OLED (3840 x 2400) VESA HDR-1000 TrueBlack 500-nits Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC",
-            "hdd": "1TB PCIe M.2 NVMe Opal 2.0 TLC Self Encrypting Gen 5 Solid State Drive",
-            "video_controller": "NVIDIA RTX PRO 3000 Blackwell Generation 12GB GDDR7",
-            "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-          },
-          "productSignature": "\\528,000 | Dell Pro Max 16 Plus Laptop MB16250,Intel Core Ultra 7 265HX (20 Core, Up to 5.30GHz, 30MB Cache, 55W),16 inch UHD+ OLED (3840 x 2400) VESA HDR-1000 TrueBlack 500-nits Touch Display, WLAN Capable,8MP 30 fps HDR RGB+IR camera with Ambient light sensor and | 32GB (2X16GB) Up to 6400MT/s DDR5 CSoDIMM Non-ECC | 1TB PCIe M.2 NVMe Opal 2.0 TLC Self Encrypting Gen 5 Solid State Drive | NVIDIA RTX PRO 3000 Blackwell Generation 12GB GDDR7 | Windows 11 Pro",
-          "stockInTimestamp": "2026-11-10T09:27:45.000Z",
-          "durationMinutes": 6033,
-          "durationHours": 100.5
         }
       ]
     },
@@ -1172,9 +1172,9 @@
       },
       "purchaseUrgency": {
         "fastSelloutMinutes": 324,
-        "medianSelloutHours": 129.3,
-        "recommendedCheckHours": 64.7,
-        "summary": "人気商品は入荷から最短【5.4時間】で完売しており、通常の在庫も中央値として約【129.3時間】で売り切れています。入荷通知を受信後【64.7時間以内】の確認・購入判断を推奨します。"
+        "medianSelloutHours": 118.9,
+        "recommendedCheckHours": 59.5,
+        "summary": "人気商品は入荷から最短【5.4時間】で完売しており、通常の在庫も中央値として約【118.9時間】で売り切れています。入荷通知を受信後【59.5時間以内】の確認・購入判断を推奨します。"
       }
     }
   },
@@ -1190,20 +1190,11 @@
           "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
           "video_controller": "Intel Integrated Graphics",
           "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-        },
-        {
-          "price": "\\341,000",
-          "specifications": "Dell Pro Precision 5 Series 16 Laptop PW516261,Intel Core Ultra 7 366H (16 Core, Up to 4.80GHz, 18MB Cache, 25W, 50 PTOPS NPU),16 inch WUXGA (1920x1200) Anti-Glare 400-nits Non-Touch Display, WLAN Capable,FHD HDR RGB Camera with Shutter, Temporal Noise Re",
-          "os_office": "Windows 11 Pro",
-          "memory": "32GB (1X32GB) LPCAMM2, 8533 MT/s, Dual-Channel",
-          "hdd": "1TB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
-          "video_controller": "NVIDIA RTX PRO 1000 Blackwell 8GB GDDR7",
-          "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable, Long Life Cycle),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE211 Wireless Card"
         }
       ],
-      "totalSnapshots": 33,
+      "totalSnapshots": 34,
       "firstSnapshotDate": "2026-09-12T08:04:28.000+09:00",
-      "lastSnapshotDate": "2026-12-17T07:17:06.000+09:00",
+      "lastSnapshotDate": "2026-12-17T11:42:14.000+09:00",
       "stockIn": {
         "totalAdded": 50,
         "byDayOfWeek": [
@@ -1736,10 +1727,10 @@
         ]
       },
       "stockOut": {
-        "totalRemoved": 49,
+        "totalRemoved": 50,
         "minDurationMinutes": 324,
         "medianDurationMinutes": 8819,
-        "averageDurationMinutes": 12926,
+        "averageDurationMinutes": 12677,
         "maxDurationMinutes": 41709,
         "durationBuckets": [
           {
@@ -1754,28 +1745,28 @@
             "minMinutes": 60,
             "maxMinutes": 360,
             "count": 2,
-            "percentage": 4.2
+            "percentage": 4.1
           },
           {
             "label": "6 〜 24 時間",
             "minMinutes": 360,
             "maxMinutes": 1440,
-            "count": 1,
-            "percentage": 2.1
+            "count": 2,
+            "percentage": 4.1
           },
           {
             "label": "1 〜 3 日",
             "minMinutes": 1440,
             "maxMinutes": 4320,
             "count": 6,
-            "percentage": 12.5
+            "percentage": 12.2
           },
           {
             "label": "3 日以上",
             "minMinutes": 4320,
             "maxMinutes": null,
             "count": 39,
-            "percentage": 81.3
+            "percentage": 79.6
           }
         ],
         "byDayOfWeek": [
@@ -1791,42 +1782,42 @@
             "dayName": "Mon",
             "dayNameJa": "月",
             "count": 7,
-            "percentage": 14.3
+            "percentage": 14
           },
           {
             "day": 2,
             "dayName": "Tue",
             "dayNameJa": "火",
             "count": 20,
-            "percentage": 40.8
+            "percentage": 40
           },
           {
             "day": 3,
             "dayName": "Wed",
             "dayNameJa": "水",
             "count": 8,
-            "percentage": 16.3
+            "percentage": 16
           },
           {
             "day": 4,
             "dayName": "Thu",
             "dayNameJa": "木",
-            "count": 6,
-            "percentage": 12.2
+            "count": 7,
+            "percentage": 14
           },
           {
             "day": 5,
             "dayName": "Fri",
             "dayNameJa": "金",
             "count": 6,
-            "percentage": 12.2
+            "percentage": 12
           },
           {
             "day": 6,
             "dayName": "Sat",
             "dayNameJa": "土",
             "count": 2,
-            "percentage": 4.1
+            "percentage": 4
           }
         ],
         "byHour": [
@@ -1883,12 +1874,12 @@
           {
             "hour": 10,
             "count": 2,
-            "percentage": 4.1
+            "percentage": 4
           },
           {
             "hour": 11,
-            "count": 3,
-            "percentage": 6.1
+            "count": 4,
+            "percentage": 8
           },
           {
             "hour": 12,
@@ -1898,12 +1889,12 @@
           {
             "hour": 13,
             "count": 22,
-            "percentage": 44.9
+            "percentage": 44
           },
           {
             "hour": 14,
             "count": 3,
-            "percentage": 6.1
+            "percentage": 6
           },
           {
             "hour": 15,
@@ -1913,17 +1904,17 @@
           {
             "hour": 16,
             "count": 4,
-            "percentage": 8.2
+            "percentage": 8
           },
           {
             "hour": 17,
             "count": 2,
-            "percentage": 4.1
+            "percentage": 4
           },
           {
             "hour": 18,
             "count": 3,
-            "percentage": 6.1
+            "percentage": 6
           },
           {
             "hour": 19,
@@ -1933,12 +1924,12 @@
           {
             "hour": 20,
             "count": 2,
-            "percentage": 4.1
+            "percentage": 4
           },
           {
             "hour": 21,
             "count": 2,
-            "percentage": 4.1
+            "percentage": 4
           },
           {
             "hour": 22,
@@ -1948,10 +1939,30 @@
           {
             "hour": 23,
             "count": 2,
-            "percentage": 4.1
+            "percentage": 4
           }
         ],
         "recentEvents": [
+          {
+            "id": "evt-out-100",
+            "type": "out",
+            "timestamp": "2026-12-17T02:42:14.000Z",
+            "timestampJstStr": "2026-12-17T11:42:14.000+09:00",
+            "target": "dell_outlets_workstations",
+            "product": {
+              "price": "\\341,000",
+              "specifications": "Dell Pro Precision 5 Series 16 Laptop PW516261,Intel Core Ultra 7 366H (16 Core, Up to 4.80GHz, 18MB Cache, 25W, 50 PTOPS NPU),16 inch WUXGA (1920x1200) Anti-Glare 400-nits Non-Touch Display, WLAN Capable,FHD HDR RGB Camera with Shutter, Temporal Noise Re",
+              "os_office": "Windows 11 Pro",
+              "memory": "32GB (1X32GB) LPCAMM2, 8533 MT/s, Dual-Channel",
+              "hdd": "1TB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive",
+              "video_controller": "NVIDIA RTX PRO 1000 Blackwell 8GB GDDR7",
+              "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable, Long Life Cycle),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE211 Wireless Card"
+            },
+            "productSignature": "\\341,000 | Dell Pro Precision 5 Series 16 Laptop PW516261,Intel Core Ultra 7 366H (16 Core, Up to 4.80GHz, 18MB Cache, 25W, 50 PTOPS NPU),16 inch WUXGA (1920x1200) Anti-Glare 400-nits Non-Touch Display, WLAN Capable,FHD HDR RGB Camera with Shutter, Temporal Noise Re | 32GB (1X32GB) LPCAMM2, 8533 MT/s, Dual-Channel | 1TB PCIe M.2 NVMe Gen 4 Class 35 Solid State Drive | NVIDIA RTX PRO 1000 Blackwell 8GB GDDR7 | Windows 11 Pro",
+            "stockInTimestamp": "2026-12-16T14:02:40.000Z",
+            "durationMinutes": 760,
+            "durationHours": 12.7
+          },
           {
             "id": "evt-out-97",
             "type": "out",
@@ -2314,26 +2325,6 @@
           },
           {
             "id": "evt-out-70",
-            "type": "out",
-            "timestamp": "2026-10-29T09:36:55.000Z",
-            "timestampJstStr": "2026-10-29T18:36:55.000+09:00",
-            "target": "dell_outlets_workstations",
-            "product": {
-              "price": "\\191,400",
-              "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-              "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-              "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-            },
-            "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro",
-            "stockInTimestamp": "2026-10-27T04:52:04.000Z",
-            "durationMinutes": 3165,
-            "durationHours": 52.8
-          },
-          {
-            "id": "evt-out-71",
             "type": "out",
             "timestamp": "2026-10-29T09:36:55.000Z",
             "timestampJstStr": "2026-10-29T18:36:55.000+09:00",
