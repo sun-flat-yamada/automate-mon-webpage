@@ -1,0 +1,6 @@
+Detected at: 2026-12-23T08:30:09Z
+Detected at (JST): 2026-12-23T17:30:09+09:00
+Repository: sun-flat-yamada/automate-mon-webpage
+URL: https://jpstore.dell.com/dfo/config.asp?prod=workstation&nav=all
+Selector: 
+Hash: a79771fb352278577d635c381691799a4a2a6243f7038a05c54893d4868f8c68
