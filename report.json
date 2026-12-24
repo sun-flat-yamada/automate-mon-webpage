@@ -1,11 +1,11 @@
 {
-  "generatedAtJst": "2026-12-24T00:58:12.277+09:00",
+  "generatedAtJst": "2026-12-24T10:44:01.263+09:00",
   "repository": "sun-flat-yamada/automate-mon-webpage",
   "overall": {
-    "totalSnapshots": 71,
-    "currentStockCount": 4,
+    "totalSnapshots": 72,
+    "currentStockCount": 2,
     "firstSnapshotDate": "2026-09-12T08:04:28.000+09:00",
-    "lastSnapshotDate": "2026-12-24T00:58:08.000+09:00",
+    "lastSnapshotDate": "2026-12-24T10:43:55.000+09:00",
     "stockIn": {
       "totalAdded": 86,
       "byDayOfWeek": [
@@ -538,10 +538,10 @@
       ]
     },
     "stockOut": {
-      "totalRemoved": 83,
+      "totalRemoved": 85,
       "minDurationMinutes": 324,
-      "medianDurationMinutes": 6353,
-      "averageDurationMinutes": 9043,
+      "medianDurationMinutes": 5867,
+      "averageDurationMinutes": 8853,
       "maxDurationMinutes": 41709,
       "durationBuckets": [
         {
@@ -556,28 +556,28 @@
           "minMinutes": 60,
           "maxMinutes": 360,
           "count": 8,
-          "percentage": 9.8
+          "percentage": 9.5
         },
         {
           "label": "6 〜 24 時間",
           "minMinutes": 360,
           "maxMinutes": 1440,
-          "count": 12,
-          "percentage": 14.6
+          "count": 14,
+          "percentage": 16.7
         },
         {
           "label": "1 〜 3 日",
           "minMinutes": 1440,
           "maxMinutes": 4320,
           "count": 13,
-          "percentage": 15.9
+          "percentage": 15.5
         },
         {
           "label": "3 日以上",
           "minMinutes": 4320,
           "maxMinutes": null,
           "count": 49,
-          "percentage": 59.8
+          "percentage": 58.3
         }
       ],
       "byDayOfWeek": [
@@ -593,49 +593,49 @@
           "dayName": "Mon",
           "dayNameJa": "月",
           "count": 9,
-          "percentage": 10.8
+          "percentage": 10.6
         },
         {
           "day": 2,
           "dayName": "Tue",
           "dayNameJa": "火",
           "count": 26,
-          "percentage": 31.3
+          "percentage": 30.6
         },
         {
           "day": 3,
           "dayName": "Wed",
           "dayNameJa": "水",
           "count": 12,
-          "percentage": 14.5
+          "percentage": 14.1
         },
         {
           "day": 4,
           "dayName": "Thu",
           "dayNameJa": "木",
-          "count": 17,
-          "percentage": 20.5
+          "count": 19,
+          "percentage": 22.4
         },
         {
           "day": 5,
           "dayName": "Fri",
           "dayNameJa": "金",
           "count": 13,
-          "percentage": 15.7
+          "percentage": 15.3
         },
         {
           "day": 6,
           "dayName": "Sat",
           "dayNameJa": "土",
           "count": 4,
-          "percentage": 4.8
+          "percentage": 4.7
         }
       ],
       "byHour": [
         {
           "hour": 0,
           "count": 4,
-          "percentage": 4.8
+          "percentage": 4.7
         },
         {
           "hour": 1,
@@ -675,22 +675,22 @@
         {
           "hour": 8,
           "count": 6,
-          "percentage": 7.2
+          "percentage": 7.1
         },
         {
           "hour": 9,
           "count": 5,
-          "percentage": 6
+          "percentage": 5.9
         },
         {
           "hour": 10,
-          "count": 3,
-          "percentage": 3.6
+          "count": 5,
+          "percentage": 5.9
         },
         {
           "hour": 11,
           "count": 4,
-          "percentage": 4.8
+          "percentage": 4.7
         },
         {
           "hour": 12,
@@ -700,12 +700,12 @@
         {
           "hour": 13,
           "count": 26,
-          "percentage": 31.3
+          "percentage": 30.6
         },
         {
           "hour": 14,
           "count": 3,
-          "percentage": 3.6
+          "percentage": 3.5
         },
         {
           "hour": 15,
@@ -715,7 +715,7 @@
         {
           "hour": 16,
           "count": 11,
-          "percentage": 13.3
+          "percentage": 12.9
         },
         {
           "hour": 17,
@@ -725,7 +725,7 @@
         {
           "hour": 18,
           "count": 4,
-          "percentage": 4.8
+          "percentage": 4.7
         },
         {
           "hour": 19,
@@ -735,7 +735,7 @@
         {
           "hour": 20,
           "count": 4,
-          "percentage": 4.8
+          "percentage": 4.7
         },
         {
           "hour": 21,
@@ -750,10 +750,50 @@
         {
           "hour": 23,
           "count": 3,
-          "percentage": 3.6
+          "percentage": 3.5
         }
       ],
       "recentEvents": [
+        {
+          "id": "evt-out-103",
+          "type": "out",
+          "timestamp": "2026-12-24T01:43:55.000Z",
+          "timestampJstStr": "2026-12-24T10:43:55.000+09:00",
+          "target": "dell_outlets_workstations",
+          "product": {
+            "price": "\\352,000",
+            "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM ECC",
+            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+            "video_controller": "NVIDIA RTX 2000 Ada 16GB GDDR6 (4 mDP to DP adapters)",
+            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\352,000 | Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX 2000 Ada 16GB GDDR6 (4 mDP to DP adapters) | Windows 11 Pro",
+          "stockInTimestamp": "2026-12-23T08:30:09.000Z",
+          "durationMinutes": 1034,
+          "durationHours": 17.2
+        },
+        {
+          "id": "evt-out-104",
+          "type": "out",
+          "timestamp": "2026-12-24T01:43:55.000Z",
+          "timestampJstStr": "2026-12-24T10:43:55.000+09:00",
+          "target": "dell_outlets_workstations",
+          "product": {
+            "price": "\\396,000",
+            "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W)",
+            "os_office": "Windows 11 Pro",
+            "memory": "32GB (1X32GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+            "hdd": "2x 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+            "video_controller": "NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7",
+            "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+          },
+          "productSignature": "\\396,000 | Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W) | 32GB (1X32GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 2x 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7 | Windows 11 Pro",
+          "stockInTimestamp": "2026-12-23T08:30:09.000Z",
+          "durationMinutes": 1034,
+          "durationHours": 17.2
+        },
         {
           "id": "evt-out-49",
           "type": "out",
@@ -1113,46 +1153,6 @@
           "stockInTimestamp": "2026-11-10T09:27:45.000Z",
           "durationMinutes": 21273,
           "durationHours": 354.6
-        },
-        {
-          "id": "evt-out-86",
-          "type": "out",
-          "timestamp": "2026-11-23T12:12:55.000Z",
-          "timestampJstStr": "2026-11-23T21:12:55.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro",
-          "stockInTimestamp": "2026-10-27T04:52:04.000Z",
-          "durationMinutes": 39321,
-          "durationHours": 655.4
-        },
-        {
-          "id": "evt-out-87",
-          "type": "out",
-          "timestamp": "2026-11-23T12:12:55.000Z",
-          "timestampJstStr": "2026-11-23T21:12:55.000+09:00",
-          "target": "dell_outlets_workstations",
-          "product": {
-            "price": "\\191,400",
-            "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-            "os_office": "Windows 11 Pro",
-            "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-            "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-            "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-            "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-          },
-          "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro",
-          "stockInTimestamp": "2026-10-27T04:52:04.000Z",
-          "durationMinutes": 39321,
-          "durationHours": 655.4
         }
       ]
     },
@@ -1172,9 +1172,9 @@
       },
       "purchaseUrgency": {
         "fastSelloutMinutes": 324,
-        "medianSelloutHours": 105.9,
-        "recommendedCheckHours": 52.9,
-        "summary": "人気商品は入荷から最短【5.4時間】で完売しており、通常の在庫も中央値として約【105.9時間】で売り切れています。入荷通知を受信後【52.9時間以内】の確認・購入判断を推奨します。"
+        "medianSelloutHours": 97.8,
+        "recommendedCheckHours": 48.9,
+        "summary": "人気商品は入荷から最短【5.4時間】で完売しており、通常の在庫も中央値として約【97.8時間】で売り切れています。入荷通知を受信後【48.9時間以内】の確認・購入判断を推奨します。"
       }
     }
   },
@@ -1190,29 +1190,11 @@
           "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
           "video_controller": "Intel Integrated Graphics",
           "others": "Magnetite,6-Cell, 96 WHr Lithium Ion Battery (Express Charge Capable),Japanese Single Pointing Backlit Copilot key Keyboard with Numeric Keypad,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-        },
-        {
-          "price": "\\352,000",
-          "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-          "os_office": "Windows 11 Pro",
-          "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM ECC",
-          "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-          "video_controller": "NVIDIA RTX 2000 Ada 16GB GDDR6 (4 mDP to DP adapters)",
-          "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
-        },
-        {
-          "price": "\\396,000",
-          "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W)",
-          "os_office": "Windows 11 Pro",
-          "memory": "32GB (1X32GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-          "hdd": "2x 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-          "video_controller": "NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7",
-          "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
         }
       ],
-      "totalSnapshots": 35,
+      "totalSnapshots": 36,
       "firstSnapshotDate": "2026-09-12T08:04:28.000+09:00",
-      "lastSnapshotDate": "2026-12-23T17:30:09.000+09:00",
+      "lastSnapshotDate": "2026-12-24T10:43:55.000+09:00",
       "stockIn": {
         "totalAdded": 52,
         "byDayOfWeek": [
@@ -1745,10 +1727,10 @@
         ]
       },
       "stockOut": {
-        "totalRemoved": 50,
+        "totalRemoved": 52,
         "minDurationMinutes": 324,
         "medianDurationMinutes": 8819,
-        "averageDurationMinutes": 12677,
+        "averageDurationMinutes": 12221,
         "maxDurationMinutes": 41709,
         "durationBuckets": [
           {
@@ -1763,28 +1745,28 @@
             "minMinutes": 60,
             "maxMinutes": 360,
             "count": 2,
-            "percentage": 4.1
+            "percentage": 3.9
           },
           {
             "label": "6 〜 24 時間",
             "minMinutes": 360,
             "maxMinutes": 1440,
-            "count": 2,
-            "percentage": 4.1
+            "count": 4,
+            "percentage": 7.8
           },
           {
             "label": "1 〜 3 日",
             "minMinutes": 1440,
             "maxMinutes": 4320,
             "count": 6,
-            "percentage": 12.2
+            "percentage": 11.8
           },
           {
             "label": "3 日以上",
             "minMinutes": 4320,
             "maxMinutes": null,
             "count": 39,
-            "percentage": 79.6
+            "percentage": 76.5
           }
         ],
         "byDayOfWeek": [
@@ -1800,42 +1782,42 @@
             "dayName": "Mon",
             "dayNameJa": "月",
             "count": 7,
-            "percentage": 14
+            "percentage": 13.5
           },
           {
             "day": 2,
             "dayName": "Tue",
             "dayNameJa": "火",
             "count": 20,
-            "percentage": 40
+            "percentage": 38.5
           },
           {
             "day": 3,
             "dayName": "Wed",
             "dayNameJa": "水",
             "count": 8,
-            "percentage": 16
+            "percentage": 15.4
           },
           {
             "day": 4,
             "dayName": "Thu",
             "dayNameJa": "木",
-            "count": 7,
-            "percentage": 14
+            "count": 9,
+            "percentage": 17.3
           },
           {
             "day": 5,
             "dayName": "Fri",
             "dayNameJa": "金",
             "count": 6,
-            "percentage": 12
+            "percentage": 11.5
           },
           {
             "day": 6,
             "dayName": "Sat",
             "dayNameJa": "土",
             "count": 2,
-            "percentage": 4
+            "percentage": 3.8
           }
         ],
         "byHour": [
@@ -1847,7 +1829,7 @@
           {
             "hour": 1,
             "count": 1,
-            "percentage": 2
+            "percentage": 1.9
           },
           {
             "hour": 2,
@@ -1872,7 +1854,7 @@
           {
             "hour": 6,
             "count": 1,
-            "percentage": 2
+            "percentage": 1.9
           },
           {
             "hour": 7,
@@ -1887,32 +1869,32 @@
           {
             "hour": 9,
             "count": 1,
-            "percentage": 2
+            "percentage": 1.9
           },
           {
             "hour": 10,
-            "count": 2,
-            "percentage": 4
+            "count": 4,
+            "percentage": 7.7
           },
           {
             "hour": 11,
             "count": 4,
-            "percentage": 8
+            "percentage": 7.7
           },
           {
             "hour": 12,
             "count": 1,
-            "percentage": 2
+            "percentage": 1.9
           },
           {
             "hour": 13,
             "count": 22,
-            "percentage": 44
+            "percentage": 42.3
           },
           {
             "hour": 14,
             "count": 3,
-            "percentage": 6
+            "percentage": 5.8
           },
           {
             "hour": 15,
@@ -1922,17 +1904,17 @@
           {
             "hour": 16,
             "count": 4,
-            "percentage": 8
+            "percentage": 7.7
           },
           {
             "hour": 17,
             "count": 2,
-            "percentage": 4
+            "percentage": 3.8
           },
           {
             "hour": 18,
             "count": 3,
-            "percentage": 6
+            "percentage": 5.8
           },
           {
             "hour": 19,
@@ -1942,12 +1924,12 @@
           {
             "hour": 20,
             "count": 2,
-            "percentage": 4
+            "percentage": 3.8
           },
           {
             "hour": 21,
             "count": 2,
-            "percentage": 4
+            "percentage": 3.8
           },
           {
             "hour": 22,
@@ -1957,10 +1939,50 @@
           {
             "hour": 23,
             "count": 2,
-            "percentage": 4
+            "percentage": 3.8
           }
         ],
         "recentEvents": [
+          {
+            "id": "evt-out-103",
+            "type": "out",
+            "timestamp": "2026-12-24T01:43:55.000Z",
+            "timestampJstStr": "2026-12-24T10:43:55.000+09:00",
+            "target": "dell_outlets_workstations",
+            "product": {
+              "price": "\\352,000",
+              "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM ECC",
+              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+              "video_controller": "NVIDIA RTX 2000 Ada 16GB GDDR6 (4 mDP to DP adapters)",
+              "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\352,000 | Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX 2000 Ada 16GB GDDR6 (4 mDP to DP adapters) | Windows 11 Pro",
+            "stockInTimestamp": "2026-12-23T08:30:09.000Z",
+            "durationMinutes": 1034,
+            "durationHours": 17.2
+          },
+          {
+            "id": "evt-out-104",
+            "type": "out",
+            "timestamp": "2026-12-24T01:43:55.000Z",
+            "timestampJstStr": "2026-12-24T10:43:55.000+09:00",
+            "target": "dell_outlets_workstations",
+            "product": {
+              "price": "\\396,000",
+              "specifications": "Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W)",
+              "os_office": "Windows 11 Pro",
+              "memory": "32GB (1X32GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
+              "hdd": "2x 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
+              "video_controller": "NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7",
+              "others": "Black,Dell KB216 Japanese Wired Black Copilot key Keyboard,Intel Wi-Fi 7 BE200 2x2 Wireless Card"
+            },
+            "productSignature": "\\396,000 | Dell Pro Max Tower T2 Desktop FCT2250,Intel Core Ultra 9 285 (24 Core, Up to 5.60GHz, 36MB Cache, 65W) | 32GB (1X32GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 2x 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX PRO 2000 Blackwell Workstation Edition (70W) 16GB GDDR7 | Windows 11 Pro",
+            "stockInTimestamp": "2026-12-23T08:30:09.000Z",
+            "durationMinutes": 1034,
+            "durationHours": 17.2
+          },
           {
             "id": "evt-out-100",
             "type": "out",
@@ -2320,46 +2342,6 @@
             "stockInTimestamp": "2026-10-27T04:52:04.000Z",
             "durationMinutes": 4526,
             "durationHours": 75.4
-          },
-          {
-            "id": "evt-out-73",
-            "type": "out",
-            "timestamp": "2026-10-30T08:18:03.000Z",
-            "timestampJstStr": "2026-10-30T17:18:03.000+09:00",
-            "target": "dell_outlets_workstations",
-            "product": {
-              "price": "\\191,400",
-              "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-              "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-              "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-            },
-            "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro",
-            "stockInTimestamp": "2026-10-27T04:52:04.000Z",
-            "durationMinutes": 4526,
-            "durationHours": 75.4
-          },
-          {
-            "id": "evt-out-70",
-            "type": "out",
-            "timestamp": "2026-10-29T09:36:55.000Z",
-            "timestampJstStr": "2026-10-29T18:36:55.000+09:00",
-            "target": "dell_outlets_workstations",
-            "product": {
-              "price": "\\191,400",
-              "specifications": "Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W)",
-              "os_office": "Windows 11 Pro",
-              "memory": "32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC",
-              "hdd": "512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive",
-              "video_controller": "NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP)",
-              "others": "Black,Dell KB216 Japanese Wired Rusty Black Copilot key Keyboard,No Wireless LAN Card"
-            },
-            "productSignature": "\\191,400 | Dell Pro Max Slim Desktop FCS1250,Intel Core Ultra 7 265 (20 Core, Up to 5.30GHz, 30MB Cache, 65W) | 32GB (2X16GB) Up to 5600MT/s DDR5 UDIMM Non-ECC | 512GB PCIe M.2 NVMe Opal 2.0 Self Encrypting Gen 4 Class 40 Solid State Drive | NVIDIA RTX A400 4GB GDDR6 (4 mDP to DP) | Windows 11 Pro",
-            "stockInTimestamp": "2026-10-27T04:52:04.000Z",
-            "durationMinutes": 3165,
-            "durationHours": 52.8
           }
         ]
       },
