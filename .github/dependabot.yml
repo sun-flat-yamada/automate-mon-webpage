@@ -23,18 +23,12 @@ updates:
     # Group minor and patch updates together to reduce PR noise
     groups:
       production-dependencies:
-        patterns:
-          - "puppeteer"
-          - "iconv-lite"
+        dependency-type: "production"
         update-types:
           - "minor"
           - "patch"
       dev-dependencies:
-        patterns:
-          - "@types/*"
-          - "jest*"
-          - "ts-*"
-          - "typescript"
+        dependency-type: "development"
         update-types:
           - "minor"
           - "patch"
@@ -57,3 +51,7 @@ updates:
       - "github-actions"
     commit-message:
       prefix: "chore(actions)"
+    groups:
+      actions:
+        patterns:
+          - "*"
